@@ -24,7 +24,7 @@ else:
 #findall
 print("\nFindAll")
 txt = "Shkolla Digjitale Prizren"
-x = re.findall("", txt)
+x = re.findall("l", txt)
 print(x)
 
 #search

@@ -47,23 +47,21 @@ print(x)
 x.clear()
 print(x)
 
-
+    # 0  1   2
 x = [10, 20, 30]
 print(x)
 
+
+# Pyetje, Si te nxjerren vetem vlerat brenda listes 10, 20, 30
 for i in x:
     print(i)
-# Pyetje, Si te nxjerren vetem vlerat brenda listes 10, 20, 30
-
-
-
 
 x = range(2, 10)
 print(x)
 
 for i in range(len(x)):
     print(x[i])
-    
+   
 #Sort List
 a = [21,1,2,29,3,78,123]
 a.sort()

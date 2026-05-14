@@ -1,0 +1,24 @@
+{
+  "player_name": "Arianit",
+  "level": 1,
+  "xp": 35,
+  "energy": 85,
+  "coins": 40,
+  "location": "kampi",
+  "inventory": [
+    "notebook"
+  ],
+  "badges": [],
+  "completed_missions": [],
+  "active_mission": null,
+  "daily_quest": null,
+  "daily_date": "",
+  "daily_completed_dates": [],
+  "stats": {
+    "commands": 18,
+    "missions_completed": 0,
+    "quizzes_won": 1,
+    "travels": 0,
+    "training_sessions": 1
+  }
+}

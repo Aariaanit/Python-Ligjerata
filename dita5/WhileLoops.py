@@ -4,14 +4,14 @@
 #While Loop
 
 i = 1
-while i < 10:
+while i <= 10:
     print(i)
     i += 1
   
 print() 
 #Break
 i = 1
-while i < 10: 
+while i <= 10: 
     print(i)
     if i == 3:
         break

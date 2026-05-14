@@ -1,0 +1,128 @@
+[
+  {
+    "timestamp": "2026-05-13 14:57:40",
+    "input": "help",
+    "intent": "help",
+    "tool_used": null,
+    "result": "Komandat:\n- emri: Arianit\n- status\n- harta\n- shko: pylli\n- mision\n- pergjigje: for loop perserit mbi liste, while punon me kusht\n- daily\n- daily: json ruan te dhena ne file dhe mund te lexohet prape\n- quiz\n- quiz: json\n- stervitje\n- statistika\n- badges\n- inventar\n- dyqan\n- blej: kafe\n- pushim\n- history\n- exit"
+  },
+  {
+    "timestamp": "2026-05-13 15:00:31",
+    "input": "emri: Arianit",
+    "intent": "set_name",
+    "tool_used": "set_name_tool",
+    "result": "Mire se erdhe, Arianit. Kampi eshte gati per aventuren e dites 22."
+  },
+  {
+    "timestamp": "2026-05-13 15:00:42",
+    "input": "quiz",
+    "intent": "quiz",
+    "tool_used": "quiz_tool",
+    "result": "Pyetje: Cili loop punon derisa nje kusht eshte True?\nHint: E ke ne dita5.\nPergjigju me: quiz: ..."
+  },
+  {
+    "timestamp": "2026-05-13 15:00:52",
+    "input": "while",
+    "intent": "general",
+    "tool_used": "suggestion_tool",
+    "result": "Nuk e kuptova komanden. Shkruaj 'help' per listen."
+  },
+  {
+    "timestamp": "2026-05-13 15:01:16",
+    "input": "quiz",
+    "intent": "quiz",
+    "tool_used": "quiz_tool",
+    "result": "Pyetje: Cili keyword krijon funksion ne Python?\nHint: Perdoret para emrit te funksionit.\nPergjigju me: quiz: ..."
+  },
+  {
+    "timestamp": "2026-05-13 15:01:31",
+    "input": "quiz def",
+    "intent": "general",
+    "tool_used": "suggestion_tool",
+    "result": "Nuk e kuptova komanden. A mos deshe 'quiz'?"
+  },
+  {
+    "timestamp": "2026-05-13 15:01:38",
+    "input": "quiz: def",
+    "intent": "quiz_answer",
+    "tool_used": "quiz_answer_tool",
+    "result": "Sakte! +20 XP dhe +5 coins."
+  },
+  {
+    "timestamp": "2026-05-13 15:01:51",
+    "input": "help",
+    "intent": "help",
+    "tool_used": null,
+    "result": "Komandat:\n- emri: Arianit\n- status\n- harta\n- shko: pylli\n- mision\n- pergjigje: for loop perserit mbi liste, while punon me kusht\n- daily\n- daily: json ruan te dhena ne file dhe mund te lexohet prape\n- quiz\n- quiz: json\n- stervitje\n- statistika\n- badges\n- inventar\n- dyqan\n- blej: kafe\n- pushim\n- history\n- exit"
+  },
+  {
+    "timestamp": "2026-05-13 15:02:15",
+    "input": "badges",
+    "intent": "badges",
+    "tool_used": "badges_tool",
+    "result": "Ende nuk ke badges. Kryej misione, quiz dhe udhetime per t'i fituar."
+  },
+  {
+    "timestamp": "2026-05-13 15:02:29",
+    "input": "statistika",
+    "intent": "statistics",
+    "tool_used": "statistics_tool",
+    "result": "Statistikat:\n- Komanda te ruajtura: 9\n- Misione te perfunduara: 0\n- Quiz te fituara: 1\n- Udhetime: 0\n- Stervitje: 0\n- Item-a ne inventar: 1\n- Badges: 0"
+  },
+  {
+    "timestamp": "2026-05-13 15:04:04",
+    "input": "inventar",
+    "intent": "inventory",
+    "tool_used": "inventory_tool",
+    "result": "Inventari:\n- notebook"
+  },
+  {
+    "timestamp": "2026-05-13 15:04:17",
+    "input": "help",
+    "intent": "help",
+    "tool_used": null,
+    "result": "Komandat:\n- emri: Arianit\n- status\n- harta\n- shko: pylli\n- mision\n- pergjigje: for loop perserit mbi liste, while punon me kusht\n- daily\n- daily: json ruan te dhena ne file dhe mund te lexohet prape\n- quiz\n- quiz: json\n- stervitje\n- statistika\n- badges\n- inventar\n- dyqan\n- blej: kafe\n- pushim\n- history\n- exit"
+  },
+  {
+    "timestamp": "2026-05-13 15:04:40",
+    "input": "stervitje",
+    "intent": "training",
+    "tool_used": "training_tool",
+    "result": "Stervitje e kryer. +15 XP, -15 energji."
+  },
+  {
+    "timestamp": "2026-05-13 15:08:24",
+    "input": "mision",
+    "intent": "new_mission",
+    "tool_used": "new_mission_tool",
+    "result": "Nuk ka mision te ri ne kete lokacion.\nShkruaj 'harta' dhe leviz ne nje vend tjeter."
+  },
+  {
+    "timestamp": "2026-05-13 15:08:48",
+    "input": "harta",
+    "intent": "map",
+    "tool_used": "map_tool",
+    "result": "Harta e aventures:\n* kampi: Kampi i Koduesit (energji per udhetim: 0)\n- pylli: Pylli i Loop-ave (energji per udhetim: 8)\n- arkiva: Arkiva JSON (energji per udhetim: 10)\n- laboratori: Laboratori i Agentit (energji per udhetim: 12)\nUdheto me: shko: pylli / shko: arkiva / shko: laboratori"
+  },
+  {
+    "timestamp": "2026-05-13 15:16:09",
+    "input": "help",
+    "intent": "help",
+    "tool_used": null,
+    "result": "Komandat:\n- emri: Arianit\n- status\n- harta\n- shko: pylli\n- mision\n- pergjigje: for loop perserit mbi liste, while punon me kusht\n- daily\n- daily: json ruan te dhena ne file dhe mund te lexohet prape\n- quiz\n- quiz: json\n- stervitje\n- statistika\n- badges\n- inventar\n- dyqan\n- blej: kafe\n- pushim\n- history\n- exit"
+  },
+  {
+    "timestamp": "2026-05-13 15:19:31",
+    "input": "help",
+    "intent": "help",
+    "tool_used": null,
+    "result": "Komandat:\n- emri: Arianit\n- status\n- harta\n- shko: pylli\n- mision\n- pergjigje: for loop perserit mbi liste, while punon me kusht\n- daily\n- daily: json ruan te dhena ne file dhe mund te lexohet prape\n- quiz\n- quiz: json\n- stervitje\n- statistika\n- badges\n- inventar\n- dyqan\n- blej: kafe\n- pushim\n- history\n- exit"
+  },
+  {
+    "timestamp": "2026-05-13 15:20:34",
+    "input": "harta",
+    "intent": "map",
+    "tool_used": "map_tool",
+    "result": "Harta e aventures:\n* kampi: Kampi i Koduesit (energji per udhetim: 0)\n- pylli: Pylli i Loop-ave (energji per udhetim: 8)\n- arkiva: Arkiva JSON (energji per udhetim: 10)\n- laboratori: Laboratori i Agentit (energji per udhetim: 12)\nUdheto me: shko: pylli / shko: arkiva / shko: laboratori"
+  }
+]

@@ -1,0 +1,263 @@
+[
+  {
+    "timestamp": "2026-04-24 14:39:18",
+    "input": "help",
+    "response": {
+      "intent": "help",
+      "tool_used": null,
+      "result": "Provo keto komanda:\n- llogarit 45 / 5\n- numero fjalet: Une po mesoj AI Agents\n- ruaj shenim: Duhet te praktikoj Python\n- shfaq shenimet\n- sa eshte ora\n- history\n- exit"
+    }
+  },
+  {
+    "timestamp": "2026-04-24 14:40:12",
+    "input": "23*4",
+    "response": {
+      "intent": "math",
+      "tool_used": "calculator_tool",
+      "result": 92
+    }
+  },
+  {
+    "timestamp": "2026-04-24 14:40:34",
+    "input": "numero fjalet: Une po mesoj AI Agents",
+    "response": {
+      "intent": "word_count",
+      "tool_used": "word_count_tool",
+      "result": "Teksti ka 5 fjale."
+    }
+  },
+  {
+    "timestamp": "2026-04-24 14:40:56",
+    "input": "help",
+    "response": {
+      "intent": "help",
+      "tool_used": null,
+      "result": "Provo keto komanda:\n- llogarit 45 / 5\n- numero fjalet: Une po mesoj AI Agents\n- ruaj shenim: Duhet te praktikoj Python\n- shfaq shenimet\n- sa eshte ora\n- history\n- exit"
+    }
+  },
+  {
+    "timestamp": "2026-04-24 14:41:22",
+    "input": "ruaj shenim: Mesimi i pare i AI Agent",
+    "response": {
+      "intent": "save_note",
+      "tool_used": "save_note_tool",
+      "result": "Shenimi u ruajt: Mesimi i pare i AI Agent"
+    }
+  },
+  {
+    "timestamp": "2026-04-24 14:41:40",
+    "input": "ruaj shenim: Mesimi i dyte i AI Agent",
+    "response": {
+      "intent": "save_note",
+      "tool_used": "save_note_tool",
+      "result": "Shenimi u ruajt: Mesimi i dyte i AI Agent"
+    }
+  },
+  {
+    "timestamp": "2026-04-24 14:41:49",
+    "input": "shfaq shenimet",
+    "response": {
+      "intent": "show_notes",
+      "tool_used": "show_notes_tool",
+      "result": "1. Mesimi i pare i AI Agent (2026-04-24 14:41:22)\n2. Mesimi i dyte i AI Agent (2026-04-24 14:41:40)"
+    }
+  },
+  {
+    "timestamp": "2026-04-24 14:42:08",
+    "input": "shfaq oren",
+    "response": {
+      "intent": "general",
+      "tool_used": null,
+      "result": "Nuk e kuptova kerkesen. Shkruaj 'help' per komandat."
+    }
+  },
+  {
+    "timestamp": "2026-04-24 14:42:20",
+    "input": "help",
+    "response": {
+      "intent": "help",
+      "tool_used": null,
+      "result": "Provo keto komanda:\n- llogarit 45 / 5\n- numero fjalet: Une po mesoj AI Agents\n- ruaj shenim: Duhet te praktikoj Python\n- shfaq shenimet\n- sa eshte ora\n- history\n- exit"
+    }
+  },
+  {
+    "timestamp": "2026-04-24 14:42:27",
+    "input": "sa eshte ora",
+    "response": {
+      "intent": "time",
+      "tool_used": "time_tool",
+      "result": "Ora aktuale eshte 14:42:27"
+    }
+  },
+  {
+    "timestamp": "2026-04-24 14:43:08",
+    "input": "exit",
+    "response": {
+      "intent": "exit",
+      "tool_used": null,
+      "result": "Duke e mbyllur Memory Agent. Suksese!"
+    }
+  },
+  {
+    "timestamp": "2026-04-24 14:44:06",
+    "input": "shfaq shenimet",
+    "response": {
+      "intent": "show_notes",
+      "tool_used": "show_notes_tool",
+      "result": "1. Mesimi i pare i AI Agent (2026-04-24 14:41:22)\n2. Mesimi i dyte i AI Agent (2026-04-24 14:41:40)"
+    }
+  },
+  {
+    "timestamp": "2026-04-24 14:45:54",
+    "input": "dal",
+    "response": {
+      "intent": "exit",
+      "tool_used": null,
+      "result": "Duke e mbyllur Memory Agent. Suksese!"
+    }
+  },
+  {
+    "timestamp": "2026-04-24 14:47:46",
+    "input": "shfaq shenimet",
+    "response": {
+      "intent": "show_notes",
+      "tool_used": "show_notes_tool",
+      "result": "Nuk ka ende shenime te ruajtura."
+    }
+  },
+  {
+    "timestamp": "2026-04-24 14:47:58",
+    "input": "sh",
+    "response": {
+      "intent": "general",
+      "tool_used": null,
+      "result": "Nuk e kuptova kerkesen. Shkruaj 'help' per komandat."
+    }
+  },
+  {
+    "timestamp": "2026-04-24 14:48:03",
+    "input": "shfaq shenime",
+    "response": {
+      "intent": "general",
+      "tool_used": null,
+      "result": "Nuk e kuptova kerkesen. Shkruaj 'help' per komandat."
+    }
+  },
+  {
+    "timestamp": "2026-04-24 14:48:09",
+    "input": "shfaq shenimet",
+    "response": {
+      "intent": "show_notes",
+      "tool_used": "show_notes_tool",
+      "result": "Nuk ka ende shenime te ruajtura."
+    }
+  },
+  {
+    "timestamp": "2026-04-29 14:50:50",
+    "input": "planifiko: meso Python dhe AI Agents",
+    "response": {
+      "intent": "plan",
+      "tool_used": "planner_tool",
+      "result": "1. Kupto qellimin: meso Python dhe AI Agents\n2. Ndaje qellimin ne detyra te vogla.\n3. Zgjidh cilat tools duhen perdorur.\n4. Ekzekuto hapat nje nga nje.\n5. Ruaj rezultatin ne history.json."
+    }
+  },
+  {
+    "timestamp": "2026-04-29 14:51:08",
+    "input": "planifiko: meso Python dhe AI Agents",
+    "response": {
+      "intent": "plan",
+      "tool_used": "planner_tool",
+      "result": "1. Kupto qellimin: meso Python dhe AI Agents\n2. Ndaje qellimin ne detyra te vogla.\n3. Zgjidh cilat tools duhen perdorur.\n4. Ekzekuto hapat nje nga nje.\n5. Ruaj rezultatin ne history.json."
+    }
+  },
+  {
+    "timestamp": "2026-04-29 14:52:37",
+    "input": "ruaj shenim: Sot mesuam workflow dhe JSON",
+    "response": {
+      "intent": "save_note",
+      "tool_used": "save_note_tool",
+      "result": "Shenimi u ruajt ne notes.json: Sot mesuam workflow dhe JSON"
+    }
+  },
+  {
+    "timestamp": "2026-04-29 14:53:04",
+    "input": "planifiko: meso Python dhe AI Agents",
+    "response": {
+      "intent": "plan",
+      "tool_used": "planner_tool",
+      "result": "1. Kupto qellimin: meso Python dhe AI Agents\n2. Ndaje qellimin ne detyra te vogla.\n3. Zgjidh cilat tools duhen perdorur.\n4. Ekzekuto hapat nje nga nje.\n5. Ruaj rezultatin ne history.json."
+    }
+  },
+  {
+    "timestamp": "2026-04-29 14:53:11",
+    "input": "llogarit 24 * 3",
+    "response": {
+      "intent": "math",
+      "tool_used": "calculator_tool",
+      "result": 72
+    }
+  },
+  {
+    "timestamp": "2026-04-29 14:53:24",
+    "input": "100-34",
+    "response": {
+      "intent": "general",
+      "tool_used": null,
+      "result": "Nuk u gjet tool i vecante per kete kerkese."
+    }
+  },
+  {
+    "timestamp": "2026-04-29 14:54:00",
+    "input": "llogarit 100 - 34",
+    "response": {
+      "intent": "math",
+      "tool_used": "calculator_tool",
+      "result": 66
+    }
+  },
+  {
+    "timestamp": "2026-04-29 14:55:37",
+    "input": "ruaj shenim: Sot mesuam AI Agents workflow",
+    "response": {
+      "intent": "save_note",
+      "tool_used": "save_note_tool",
+      "result": "Shenimi u ruajt ne notes.json: Sot mesuam AI Agents workflow"
+    }
+  },
+  {
+    "timestamp": "2026-04-29 15:01:18",
+    "input": "planifiko: meso Python dhe AI Agents",
+    "response": {
+      "intent": "plan",
+      "tool_used": "planner_tool",
+      "result": "1. Kupto qellimin: meso Python dhe AI Agents\n2. Ndaje qellimin ne detyra te vogla.\n3. Zgjidh cilat tools duhen perdorur.\n4. Ekzekuto hapat nje nga nje.\n5. Ruaj rezultatin ne history.json."
+    }
+  },
+  {
+    "timestamp": "2026-04-29 15:21:51",
+    "input": "help",
+    "response": {
+      "intent": "help",
+      "tool_used": null,
+      "result": "Provo keto komanda:\n- krijo plan mesimi: Python functions\n- krijo plan mesimi: AI Agents\n- kontrollo progresin\n- ruaj shenim: Sot mesova JSON\n- shfaq shenimet\n- fshij shenimet\n- history\n- exit"
+    }
+  },
+  {
+    "timestamp": "2026-04-29 15:25:07",
+    "input": "exit",
+    "response": {
+      "intent": "exit",
+      "tool_used": null,
+      "result": "Duke e mbyllur Study Coach Agent. Suksese ne mesim!"
+    }
+  },
+  {
+    "timestamp": "2026-04-29 15:36:55",
+    "input": "help",
+    "response": {
+      "intent": "help",
+      "tool_used": null,
+      "result": "Provo keto komanda:\n- krijo plan mesimi: Python functions\n- krijo plan mesimi: AI Agents\n- kontrollo progresin\n- ruaj shenim: Sot mesova JSON\n- shfaq shenimet\n- fshij shenimet\n- history\n- exit"
+    }
+  }
+]

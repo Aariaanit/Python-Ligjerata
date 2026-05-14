@@ -1,0 +1,13 @@
+{
+  "player_name": "Arianit",
+  "level": 1,
+  "xp": 20,
+  "energy": 100,
+  "coins": 10,
+  "inventory": [
+    "notebook",
+    "usb_drive"
+  ],
+  "completed_missions": [],
+  "active_mission": null
+}

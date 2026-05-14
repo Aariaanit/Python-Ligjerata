@@ -27,7 +27,7 @@ name("Arianit", "Tershnjaku")
 #Arbitrary Arguments, *args
 
 def nota(*vlera):
-    print("Nota eshte: " , vlera[3])
+    print("Nota eshte: " , vlera[0])
 
 nota(2, 3, 4, 5)
 

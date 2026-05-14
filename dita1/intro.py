@@ -70,7 +70,7 @@ print(firstName + lastName)
 
 x = 20
 name = 'Arianit'
-# print(x + name)
+#print(x + name)
 print(x , name)
 
 print(x , x)

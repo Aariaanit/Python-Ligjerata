@@ -26,7 +26,6 @@ p3 = Person("Niti", 28)
 print(p3.x)
 print(p3.y)
 
-
 print("\nThe __str__() Function")
 class Person:
   def __init__(self, name, age):

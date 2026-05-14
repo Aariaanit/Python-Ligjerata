@@ -11,7 +11,7 @@ ut labore et dolore magna aliqua."""
 print(text)
  
 txt = "Shkolla Digjitale"
-print(txt[2]) 
+print(txt[0]) 
 
 name = "Shkolla Digitale Prizren"
 print(len(name))
@@ -84,9 +84,9 @@ x = txt.capitalize()
 
 print(x)
 
-txt = "Shkolla Digjitale Prizren Prizren"
+txt = " Shkolla Digjitale Prizren Prizren "
 
-x = txt.center(90,"-")
+x = txt.center(40,"-")
 
 print(x)
 

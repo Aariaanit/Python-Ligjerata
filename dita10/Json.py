@@ -40,9 +40,6 @@ print(json.dumps(True))
 print(json.dumps(False))
 print(json.dumps(None))
 
-
-
-
 x = {
   "name": "Arianit",
   "age": 29,

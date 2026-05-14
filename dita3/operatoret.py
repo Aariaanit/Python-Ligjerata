@@ -6,15 +6,16 @@ print(x + y)
 print(x - y)
 print(x * y)
 print(y / x)
-print(x % y)
+print(x % y)  #11 : 2 = 1
 print(x ** y) #2 fuqi 5
-print(81 // 4)
+print(101 // 4)
 print()
+
 #Assignment operators
 print("Assignment operators")
 x = 5
 print(x)
-x += 3
+x += 3  #x = x + 3
 print(x)
 x -= 3
 print(x)
@@ -53,7 +54,7 @@ x <<= 3
 print(x) # 5 << 3 = 00000000000101000
 
 x = 5
-x >>= 3
+x >>= 3  #5 = 0000000000000000
 print(x)
 
 #Comparison operators
@@ -71,7 +72,7 @@ print(x <= y)
 print("Logical operators")
 #Logical operators
 print(x > 3 and x < 10)
-print(x > 3 or x < 10)
+print(x < 3 or x < 10)
 print(not(x > 3 and x < 10))
 
 #Identity operators

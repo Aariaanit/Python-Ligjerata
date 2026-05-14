@@ -39,7 +39,7 @@ finally:
   
 
 try:
-  f = open("demofile.txt","w")
+  f = open("demofile3.txt", "w")
   try:
     f.write("Arianit Tershnjaku")
   except:

@@ -5,7 +5,7 @@ print(text)
 
 print(type(text))
 
-x = text[0]
+x = text[1]
 print(x) 
 
 text[2]="Prishtine"

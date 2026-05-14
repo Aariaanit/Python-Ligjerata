@@ -3,7 +3,7 @@
 text = {
     "First Name": "Arianit", 
     "Last Name": "Tershnjaku",
-    "Age": 29
+    "Age": 31
 }
 print(text)
 
@@ -35,3 +35,5 @@ print(laptop)
 
 laptop["SSD"]="256GB"
 print(laptop)
+
+

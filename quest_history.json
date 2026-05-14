@@ -1,0 +1,100 @@
+[
+  {
+    "timestamp": "2026-05-04 14:44:04",
+    "input": "& C:/Users/ArianitDB/AppData/Local/Python/bin/python.exe c:/Users/ArianitDB/Desktop/Python/dita21_Quest_Agent/quest_agent.py",
+    "intent": "general",
+    "tool_used": null,
+    "result": "Nuk e kuptova kerkesen. Shkruaj 'help' per komandat."
+  },
+  {
+    "timestamp": "2026-05-04 14:44:23",
+    "input": "exit",
+    "intent": "exit",
+    "tool_used": null,
+    "result": "Duke e mbyllur Quest Agent. Shihemi ne misionin tjeter!"
+  },
+  {
+    "timestamp": "2026-05-04 15:27:17",
+    "input": "help",
+    "intent": "help",
+    "tool_used": null,
+    "result": "Komandat:\n- emri: Arianit\n- status\n- statistika\n- mision\n- pergjigje: funksioni merr input dhe kthen rezultat\n- quiz\n- quiz: json\n- inventar\n- dyqan\n- blej: kafe\n- blej: usb\n- pushim\n- history\n- exit"
+  },
+  {
+    "timestamp": "2026-05-04 15:27:29",
+    "input": "blej",
+    "intent": "general",
+    "tool_used": null,
+    "result": "Nuk e kuptova kerkesen. Shkruaj 'help' per komandat."
+  },
+  {
+    "timestamp": "2026-05-04 15:27:34",
+    "input": "blej",
+    "intent": "general",
+    "tool_used": null,
+    "result": "Nuk e kuptova kerkesen. Shkruaj 'help' per komandat."
+  },
+  {
+    "timestamp": "2026-05-04 15:27:42",
+    "input": "dyqan",
+    "intent": "shop",
+    "tool_used": "shop_tool",
+    "result": "Dyqani:\n- kafe: 10 coins, rikthen 20 energji\n- libri: 30 coins, jep 35 XP\n- usb: 20 coins, shton usb_drive ne inventar\nBli me: blej: kafe, blej: libri ose blej: usb"
+  },
+  {
+    "timestamp": "2026-05-04 15:27:51",
+    "input": "blej usb",
+    "intent": "general",
+    "tool_used": null,
+    "result": "Nuk e kuptova kerkesen. Shkruaj 'help' per komandat."
+  },
+  {
+    "timestamp": "2026-05-04 15:28:02",
+    "input": "blej: usb",
+    "intent": "buy",
+    "tool_used": "buy_tool",
+    "result": "Bleve usb. Item i ri: usb_drive."
+  },
+  {
+    "timestamp": "2026-05-04 15:28:19",
+    "input": "status",
+    "intent": "status",
+    "tool_used": "status_tool",
+    "result": "Lojtari: pa emer\nLevel: 1\nXP: 0/100\nEnergji: 100\nCoins: 5\nMision aktiv: asnje\nMisione te perfunduara: 0"
+  },
+  {
+    "timestamp": "2026-05-04 15:28:45",
+    "input": "Emri: Arianit",
+    "intent": "set_name",
+    "tool_used": "set_name_tool",
+    "result": "Mire se erdhe ne Quest Agent, Arianit."
+  },
+  {
+    "timestamp": "2026-05-13 14:57:53",
+    "input": "help",
+    "intent": "help",
+    "tool_used": null,
+    "result": "Komandat:\n- emri: Arianit\n- status\n- mision\n- pergjigje: funksioni merr input dhe kthen rezultat\n- quiz\n- quiz: json\n- inventar\n- dyqan\n- blej: kafe\n- pushim\n- history\n- exit"
+  },
+  {
+    "timestamp": "2026-05-13 14:58:52",
+    "input": "quiz",
+    "intent": "quiz",
+    "tool_used": "quiz_tool",
+    "result": "Pyetje: Cili keyword perdoret per te krijuar funksion ne Python?\nHint: Fillon shumicen e funksioneve ne keto ushtrime.\nPergjigju me: quiz: ..."
+  },
+  {
+    "timestamp": "2026-05-13 14:59:09",
+    "input": "quiz: def",
+    "intent": "quiz_answer",
+    "tool_used": "quiz_answer_tool",
+    "result": "Sakte! +20 XP dhe +5 coins."
+  },
+  {
+    "timestamp": "2026-05-13 14:59:45",
+    "input": "clear",
+    "intent": "general",
+    "tool_used": null,
+    "result": "Nuk e kuptova kerkesen. Shkruaj 'help' per komandat."
+  }
+]

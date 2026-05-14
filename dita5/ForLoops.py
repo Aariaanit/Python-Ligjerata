@@ -14,8 +14,6 @@ text = ['Shkolla', 'Digjitale', 'Prizren']
 for i in text:
     print(i)
     
-    
-    
 for i in 'Prizren':
     print(i)
     
@@ -68,9 +66,9 @@ else:
 print()
 print("Nested Loops")
 
-name = ["Arianit", "Tershnjaku", 31]
+name = [1,2,3]
 
-text = ['Shkolla', 'Digjitale', 'Prizren']
+text = [1,2,3]
 
 for x in name:
     for y in text:
