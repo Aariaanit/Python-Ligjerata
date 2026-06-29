@@ -2,7 +2,7 @@
 # a = 1
 # This is not valid syntax for a for loop in Python. 
 # For loops in Python are typically used to iterate over a sequence (like a list, tuple, string, etc.) or to execute a block of code a specific number of times using the range() function.
-# for a < 10: # 
+# for a < 10: 
 #     print(a)
 #     a+=1
 

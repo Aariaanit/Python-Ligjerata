@@ -72,3 +72,5 @@ p1.y = 40
 print(p1.y)
 
 del p1.y
+
+#print(p1.y)

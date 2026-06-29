@@ -259,5 +259,922 @@
       "tool_used": null,
       "result": "Provo keto komanda:\n- krijo plan mesimi: Python functions\n- krijo plan mesimi: AI Agents\n- kontrollo progresin\n- ruaj shenim: Sot mesova JSON\n- shfaq shenimet\n- fshij shenimet\n- history\n- exit"
     }
+  },
+  {
+    "timestamp": "2026-05-15 15:55:06",
+    "input": "help",
+    "response": {
+      "intent": "help",
+      "tool_used": null,
+      "result": "Provo keto komanda:\n- krijo plan mesimi: Python functions\n- krijo plan mesimi: AI Agents\n- kontrollo progresin\n- ruaj shenim: Sot mesova JSON\n- shfaq shenimet\n- fshij shenimet\n- history\n- exit"
+    }
+  },
+  {
+    "timestamp": "2026-05-15 15:55:39",
+    "input": "krijo plan mesimi: Python functions",
+    "response": {
+      "intent": "study_plan",
+      "tool_used": "study_plan_tool",
+      "result": "Plani per: Python functions\n1. Lexo teorine kryesore per Python functions.\n2. Shkruaj 3 shembuj te thjeshte.\n3. Provo nje ushtrim ku gabon dhe e rregullon gabimin.\n4. Krijo nje mini-projekt me kete teme.\n5. Ruaj cfare mesove ne notes.json."
+    }
+  },
+  {
+    "timestamp": "2026-05-15 15:57:02",
+    "input": "1",
+    "response": {
+      "intent": "general",
+      "tool_used": null,
+      "result": "Nuk e kuptova kerkesen. Shkruaj 'help' per komandat."
+    }
+  },
+  {
+    "timestamp": "2026-05-15 15:57:12",
+    "input": "help",
+    "response": {
+      "intent": "help",
+      "tool_used": null,
+      "result": "Provo keto komanda:\n- krijo plan mesimi: Python functions\n- krijo plan mesimi: AI Agents\n- kontrollo progresin\n- ruaj shenim: Sot mesova JSON\n- shfaq shenimet\n- fshij shenimet\n- history\n- exit"
+    }
+  },
+  {
+    "timestamp": "2026-05-15 15:57:18",
+    "input": "krijo plan mesimi: AI Agents",
+    "response": {
+      "intent": "study_plan",
+      "tool_used": "study_plan_tool",
+      "result": "Plani per: AI Agents\n1. Lexo teorine kryesore per AI Agents.\n2. Shkruaj 3 shembuj te thjeshte.\n3. Provo nje ushtrim ku gabon dhe e rregullon gabimin.\n4. Krijo nje mini-projekt me kete teme.\n5. Ruaj cfare mesove ne notes.json."
+    }
+  },
+  {
+    "timestamp": "2026-05-15 15:57:39",
+    "input": "shfaq shenimet",
+    "response": {
+      "intent": "show_notes",
+      "tool_used": "show_notes_tool",
+      "result": "1. Duhet te praktikoj me shume (2026-04-24 14:57:27)\n2. Sot mesuam workflow dhe JSON (2026-04-29 14:52:37)\n3. Sot mesuam AI Agents workflow (2026-04-29 14:55:37)\n4. Plan mesimi per Python functions u krijua. (2026-05-15 15:55:39)\n5. Plan mesimi per AI Agents u krijua. (2026-05-15 15:57:18)"
+    }
+  },
+  {
+    "timestamp": "2026-05-15 15:58:38",
+    "input": "kontrollo progresin",
+    "response": {
+      "intent": "check_progress",
+      "tool_used": "check_progress_tool",
+      "result": "Ke 5 shenime te ruajtura.\nPo nderton rutine te mire.\nVazhdo me ushtrime praktike."
+    }
+  },
+  {
+    "timestamp": "2026-05-15 15:59:24",
+    "input": "help",
+    "response": {
+      "intent": "help",
+      "tool_used": null,
+      "result": "Provo keto komanda:\n- krijo plan mesimi: Python functions\n- krijo plan mesimi: AI Agents\n- kontrollo progresin\n- ruaj shenim: Sot mesova JSON\n- shfaq shenimet\n- fshij shenimet\n- history\n- exit"
+    }
+  },
+  {
+    "timestamp": "2026-05-15 15:59:37",
+    "input": "ruaj shenim: Sot mesova JSON",
+    "response": {
+      "intent": "save_note",
+      "tool_used": "save_note_tool",
+      "result": "Shenimi u ruajt: Sot mesova JSON"
+    }
+  },
+  {
+    "timestamp": "2026-05-15 15:59:52",
+    "input": "ruaj shenim: Sot mesova AI Agents",
+    "response": {
+      "intent": "save_note",
+      "tool_used": "save_note_tool",
+      "result": "Shenimi u ruajt: Sot mesova AI Agents"
+    }
+  },
+  {
+    "timestamp": "2026-05-15 16:00:08",
+    "input": "& C:/Users/ArianitDB/AppData/Local/Python/bin/python.exe c:/Users/ArianitDB/Desktop/Python/dita20_AIAgent_Workflow/workflow_agent.py",
+    "response": {
+      "intent": "general",
+      "tool_used": null,
+      "result": "Nuk e kuptova kerkesen. Shkruaj 'help' per komandat."
+    }
+  },
+  {
+    "timestamp": "2026-05-15 16:00:12",
+    "input": "exit",
+    "response": {
+      "intent": "exit",
+      "tool_used": null,
+      "result": "Duke e mbyllur Study Coach Agent. Suksese ne mesim!"
+    }
+  },
+  {
+    "timestamp": "2026-05-15 16:00:24",
+    "input": "help",
+    "response": {
+      "intent": "help",
+      "tool_used": null,
+      "plan": [],
+      "result": "Provo keto komanda:\n- planifiko: meso Python per provim\n- shto detyre: ushtro funksionet\n- ruaj shenim: perserit AI Agents\n- shfaq detyrat\n- shfaq shenimet\n- kontrollo tekstin: Une po mesoj AI Agents\n- llogarit 25 * 4\n- history\n- exit"
+    }
+  },
+  {
+    "timestamp": "2026-05-15 16:00:48",
+    "input": "planifiko: meso Python per provim",
+    "response": {
+      "intent": "plan",
+      "tool_used": "planner_tool",
+      "plan": [
+        "Merr qellimin",
+        "Krijo hapa",
+        "Kthe planin final"
+      ],
+      "result": "1. Percakto qellimin: meso Python per provim\n2. Ndaje qellimin ne hapa te vegjel.\n3. Zgjidh tool-in ose veprimin per secilin hap.\n4. Ekzekuto hapat me radhe.\n5. Kontrollo rezultatin dhe permireso nese duhet."
+    }
+  },
+  {
+    "timestamp": "2026-05-15 16:01:17",
+    "input": "shto detyre: Ushtrime per AI Agents",
+    "response": {
+      "intent": "add_task",
+      "tool_used": "add_note_tool",
+      "plan": [
+        "Lexo tekstin pas ':'",
+        "Ruaje shenimin ne notes.json",
+        "Kthe konfirmim"
+      ],
+      "result": "Shenimi u ruajt: Ushtrime per AI Agents"
+    }
+  },
+  {
+    "timestamp": "2026-05-15 16:04:00",
+    "input": "exit",
+    "response": {
+      "intent": "exit",
+      "tool_used": null,
+      "plan": [],
+      "result": "Duke e mbyllur Workflow Agent. Suksese ne ushtrime!"
+    }
+  },
+  {
+    "timestamp": "2026-05-15 16:06:19",
+    "input": "planifiko: meso Python dhe AI Agents",
+    "response": {
+      "intent": "plan",
+      "tool_used": "planner_tool",
+      "result": "1. Kupto qellimin: meso Python dhe AI Agents\n2. Ndaje qellimin ne detyra te vogla.\n3. Zgjidh cilat tools duhen perdorur.\n4. Ekzekuto hapat nje nga nje.\n5. Ruaj rezultatin ne history.json."
+    }
+  },
+  {
+    "timestamp": "2026-05-15 16:06:59",
+    "input": "ruaj shenim: Sot mesuam workflow dhe JSON",
+    "response": {
+      "intent": "save_note",
+      "tool_used": "save_note_tool",
+      "result": "Shenimi u ruajt ne notes.json: Sot mesuam workflow dhe JSON"
+    }
+  },
+  {
+    "timestamp": "2026-05-15 16:07:30",
+    "input": "shfaq shenimet",
+    "response": {
+      "intent": "show_notes",
+      "tool_used": "show_notes_tool",
+      "result": "1. Duhet te praktikoj me shume (2026-04-24 14:57:27)\n2. Sot mesuam workflow dhe JSON (2026-04-29 14:52:37)\n3. Sot mesuam AI Agents workflow (2026-04-29 14:55:37)\n4. Plan mesimi per Python functions u krijua. (2026-05-15 15:55:39)\n5. Plan mesimi per AI Agents u krijua. (2026-05-15 15:57:18)\n6. Sot mesova JSON (2026-05-15 15:59:37)\n7. Sot mesova AI Agents (2026-05-15 15:59:52)\n8. Ushtrime per AI Agents (2026-05-15 16:01:17)\n9. Sot mesuam workflow dhe JSON (2026-05-15 16:06:59)"
+    }
+  },
+  {
+    "timestamp": "2026-05-15 16:07:43",
+    "input": "llogarit 24 * 3",
+    "response": {
+      "intent": "math",
+      "tool_used": "calculator_tool",
+      "result": 72
+    }
+  },
+  {
+    "timestamp": "2026-06-16 19:20:47",
+    "input": "& C:/Users/ArianitDB/AppData/Local/Python/bin/python.exe c:/Users/ArianitDB/Desktop/Python/dita20_AIAgent_Workflow/study_coach_agent.py",
+    "response": {
+      "intent": "general",
+      "tool_used": null,
+      "result": "Nuk e kuptova kerkesen. Shkruaj 'help' per komandat."
+    }
+  },
+  {
+    "timestamp": "2026-06-16 19:20:51",
+    "input": "help",
+    "response": {
+      "intent": "help",
+      "tool_used": null,
+      "result": "Provo keto komanda:\n- krijo plan mesimi: Python functions\n- krijo plan mesimi: AI Agents\n- kontrollo progresin\n- ruaj shenim: Sot mesova JSON\n- shfaq shenimet\n- fshij shenimet\n- history\n- exit"
+    }
+  },
+  {
+    "timestamp": "2026-06-16 19:21:09",
+    "input": "rijo plan mesimi: Python functions",
+    "response": {
+      "intent": "general",
+      "tool_used": null,
+      "result": "Nuk e kuptova kerkesen. Shkruaj 'help' per komandat."
+    }
+  },
+  {
+    "timestamp": "2026-06-16 19:21:26",
+    "input": "rijo plan mesimi: Python functions",
+    "response": {
+      "intent": "general",
+      "tool_used": null,
+      "result": "Nuk e kuptova kerkesen. Shkruaj 'help' per komandat."
+    }
+  },
+  {
+    "timestamp": "2026-06-16 19:21:34",
+    "input": "krijo plan mesimi: Python functions",
+    "response": {
+      "intent": "study_plan",
+      "tool_used": "study_plan_tool",
+      "result": "Plani per: Python functions\n1. Lexo teorine kryesore per Python functions.\n2. Shkruaj 3 shembuj te thjeshte.\n3. Provo nje ushtrim ku gabon dhe e rregullon gabimin.\n4. Krijo nje mini-projekt me kete teme.\n5. Ruaj cfare mesove ne notes.json."
+    }
+  },
+  {
+    "timestamp": "2026-06-16 19:21:45",
+    "input": "gh",
+    "response": {
+      "intent": "general",
+      "tool_used": null,
+      "result": "Nuk e kuptova kerkesen. Shkruaj 'help' per komandat."
+    }
+  },
+  {
+    "timestamp": "2026-06-16 19:22:12",
+    "input": "exit",
+    "response": {
+      "intent": "exit",
+      "tool_used": null,
+      "result": "Duke e mbyllur Study Coach Agent. Suksese ne mesim!"
+    }
+  },
+  {
+    "timestamp": "2026-06-16 19:23:40",
+    "input": "help",
+    "response": {
+      "intent": "help",
+      "tool_used": null,
+      "plan": [],
+      "result": "Provo keto komanda:\n- planifiko: meso Python per provim\n- shto detyre: ushtro funksionet\n- ruaj shenim: perserit AI Agents\n- shfaq detyrat\n- shfaq shenimet\n- kontrollo tekstin: Une po mesoj AI Agents\n- llogarit 25 * 4\n- history\n- exit"
+    }
+  },
+  {
+    "timestamp": "2026-06-16 19:24:02",
+    "input": "planifiko: meso Python per provim",
+    "response": {
+      "intent": "plan",
+      "tool_used": "planner_tool",
+      "plan": [
+        "Merr qellimin",
+        "Krijo hapa",
+        "Kthe planin final"
+      ],
+      "result": "1. Percakto qellimin: meso Python per provim\n2. Ndaje qellimin ne hapa te vegjel.\n3. Zgjidh tool-in ose veprimin per secilin hap.\n4. Ekzekuto hapat me radhe.\n5. Kontrollo rezultatin dhe permireso nese duhet."
+    }
+  },
+  {
+    "timestamp": "2026-06-16 19:24:31",
+    "input": "shto detyre: ushtro funksionet",
+    "response": {
+      "intent": "add_task",
+      "tool_used": "add_note_tool",
+      "plan": [
+        "Lexo tekstin pas ':'",
+        "Ruaje shenimin ne notes.json",
+        "Kthe konfirmim"
+      ],
+      "result": "Shenimi u ruajt: ushtro funksionet"
+    }
+  },
+  {
+    "timestamp": "2026-06-16 19:25:03",
+    "input": "shto detyre: detyr per AI Agents",
+    "response": {
+      "intent": "add_task",
+      "tool_used": "add_note_tool",
+      "plan": [
+        "Lexo tekstin pas ':'",
+        "Ruaje shenimin ne notes.json",
+        "Kthe konfirmim"
+      ],
+      "result": "Shenimi u ruajt: detyr per AI Agents"
+    }
+  },
+  {
+    "timestamp": "2026-06-16 19:28:29",
+    "input": "& C:/Users/ArianitDB/AppData/Local/Python/bin/python.exe c:/Users/ArianitDB/Desktop/Python/dita20_AIAgent_Workflow/workflow2.py",
+    "response": {
+      "intent": "general",
+      "tool_used": null,
+      "plan": [],
+      "result": "Nuk e kuptova kerkesen. Shkruaj 'help' per komandat."
+    }
+  },
+  {
+    "timestamp": "2026-06-16 19:28:32",
+    "input": "exit",
+    "response": {
+      "intent": "exit",
+      "tool_used": null,
+      "plan": [],
+      "result": "Duke e mbyllur Workflow Agent. Suksese ne ushtrime!"
+    }
+  },
+  {
+    "timestamp": "2026-06-16 19:28:49",
+    "input": "exit",
+    "response": {
+      "intent": "general",
+      "tool_used": null,
+      "result": "Nuk u gjet tool i vecante per kete kerkese."
+    }
+  },
+  {
+    "timestamp": "2026-06-16 19:29:48",
+    "input": "planifiko: meso Python dhe AI Agents",
+    "response": {
+      "intent": "plan",
+      "tool_used": "planner_tool",
+      "result": "1. Kupto qellimin: meso Python dhe AI Agents\n2. Ndaje qellimin ne detyra te vogla.\n3. Zgjidh cilat tools duhen perdorur.\n4. Ekzekuto hapat nje nga nje.\n5. Ruaj rezultatin ne history.json."
+    }
+  },
+  {
+    "timestamp": "2026-06-16 19:30:18",
+    "input": "llogarit 24 * 3",
+    "response": {
+      "intent": "math",
+      "tool_used": "calculator_tool",
+      "result": 72
+    }
+  },
+  {
+    "timestamp": "2026-06-16 19:30:29",
+    "input": "ruaj shenim: Sot mesuam workflow dhe JSON",
+    "response": {
+      "intent": "save_note",
+      "tool_used": "save_note_tool",
+      "result": "Shenimi u ruajt ne notes.json: Sot mesuam workflow dhe JSON"
+    }
+  },
+  {
+    "timestamp": "2026-06-17 12:05:48",
+    "input": "help",
+    "response": {
+      "intent": "help",
+      "tool_used": null,
+      "result": "Provo keto komanda:\n- krijo plan mesimi: Python functions\n- krijo plan mesimi: AI Agents\n- kontrollo progresin\n- ruaj shenim: Sot mesova JSON\n- shfaq shenimet\n- fshij shenimet\n- history\n- exit"
+    }
+  },
+  {
+    "timestamp": "2026-06-17 12:06:08",
+    "input": "help",
+    "response": {
+      "intent": "help",
+      "tool_used": null,
+      "plan": [],
+      "result": "Provo keto komanda:\n- planifiko: meso Python per provim\n- shto detyre: ushtro funksionet\n- ruaj shenim: perserit AI Agents\n- shfaq detyrat\n- shfaq shenimet\n- kontrollo tekstin: Une po mesoj AI Agents\n- llogarit 25 * 4\n- history\n- exit"
+    }
+  },
+  {
+    "timestamp": "2026-06-17 12:06:19",
+    "input": "planifiko: meso Python per provim",
+    "response": {
+      "intent": "plan",
+      "tool_used": "planner_tool",
+      "plan": [
+        "Merr qellimin",
+        "Krijo hapa",
+        "Kthe planin final"
+      ],
+      "result": "1. Percakto qellimin: meso Python per provim\n2. Ndaje qellimin ne hapa te vegjel.\n3. Zgjidh tool-in ose veprimin per secilin hap.\n4. Ekzekuto hapat me radhe.\n5. Kontrollo rezultatin dhe permireso nese duhet."
+    }
+  },
+  {
+    "timestamp": "2026-06-17 12:06:34",
+    "input": "planifiko: meso Python dhe AI Agents",
+    "response": {
+      "intent": "plan",
+      "tool_used": "planner_tool",
+      "result": "1. Kupto qellimin: meso Python dhe AI Agents\n2. Ndaje qellimin ne detyra te vogla.\n3. Zgjidh cilat tools duhen perdorur.\n4. Ekzekuto hapat nje nga nje.\n5. Ruaj rezultatin ne history.json."
+    }
+  },
+  {
+    "timestamp": "2026-06-17 12:06:44",
+    "input": "ruaj shenim: Sot mesuam workflow dhe JSON",
+    "response": {
+      "intent": "save_note",
+      "tool_used": "save_note_tool",
+      "result": "Shenimi u ruajt ne notes.json: Sot mesuam workflow dhe JSON"
+    }
+  },
+  {
+    "timestamp": "2026-06-17 12:07:17",
+    "input": "exit",
+    "response": {
+      "intent": "general",
+      "tool_used": null,
+      "result": "Nuk u gjet tool i vecante per kete kerkese."
+    }
+  },
+  {
+    "timestamp": "2026-06-17 12:07:33",
+    "input": "planifiko: meso Python dhe AI Agents",
+    "response": {
+      "intent": "plan",
+      "tool_used": "planner_tool",
+      "result": "1. Kupto qellimin: meso Python dhe AI Agents\n2. Ndaje qellimin ne detyra te vogla.\n3. Zgjidh cilat tools duhen perdorur.\n4. Ekzekuto hapat nje nga nje.\n5. Ruaj rezultatin ne history.json."
+    }
+  },
+  {
+    "timestamp": "2026-06-17 12:07:57",
+    "input": "llogarit 24 * 3",
+    "response": {
+      "intent": "math",
+      "tool_used": "calculator_tool",
+      "result": 72
+    }
+  },
+  {
+    "timestamp": "2026-06-23 19:10:01",
+    "input": "& C:/Users/ArianitDB/AppData/Local/Python/bin/python.exe c:/Users/ArianitDB/Desktop/Python/dita20_AIAgent_Workflow/workflow_agent.py",
+    "response": {
+      "intent": "general",
+      "tool_used": null,
+      "plan": [],
+      "result": "Nuk e kuptova kerkesen. Shkruaj 'help' per komandat."
+    }
+  },
+  {
+    "timestamp": "2026-06-23 19:10:03",
+    "input": "& C:/Users/ArianitDB/AppData/Local/Python/bin/python.exe c:/Users/ArianitDB/Desktop/Python/dita20_AIAgent_Workflow/workflow_agent.py",
+    "response": {
+      "intent": "general",
+      "tool_used": null,
+      "plan": [],
+      "result": "Nuk e kuptova kerkesen. Shkruaj 'help' per komandat."
+    }
+  },
+  {
+    "timestamp": "2026-06-23 19:19:40",
+    "input": "help",
+    "response": {
+      "intent": "help",
+      "tool_used": null,
+      "plan": [],
+      "result": "Provo keto komanda:\n- planifiko: meso Python per provim\n- shto detyre: ushtro funksionet\n- ruaj shenim: perserit AI Agents\n- shfaq detyrat\n- shfaq shenimet\n- kontrollo tekstin: Une po mesoj AI Agents\n- llogarit 25 * 4\n- history\n- exit"
+    }
+  },
+  {
+    "timestamp": "2026-06-23 19:36:41",
+    "input": "exit",
+    "response": {
+      "intent": "exit",
+      "tool_used": null,
+      "plan": [],
+      "result": "Duke e mbyllur Workflow Agent. Suksese ne ushtrime!"
+    }
+  },
+  {
+    "timestamp": "2026-06-23 19:36:44",
+    "input": "exit",
+    "response": {
+      "intent": "exit",
+      "tool_used": null,
+      "plan": [],
+      "result": "Duke e mbyllur Workflow Agent. Suksese ne ushtrime!"
+    }
+  },
+  {
+    "timestamp": "2026-06-23 19:37:01",
+    "input": "shto detyre: ushtro funksionet",
+    "response": {
+      "intent": "add_task",
+      "tool_used": "add_note_tool",
+      "plan": [
+        "Lexo tekstin pas ':'",
+        "Ruaje shenimin ne notes.json",
+        "Kthe konfirmim"
+      ],
+      "result": "Shenimi u ruajt: ushtro funksionet"
+    }
+  },
+  {
+    "timestamp": "2026-06-23 19:37:07",
+    "input": "shfaq detyrat",
+    "response": {
+      "intent": "show_tasks",
+      "tool_used": "show_notes_tool",
+      "plan": [
+        "Lexo notes.json",
+        "Formatizo listen",
+        "Shfaq rezultatin"
+      ],
+      "result": "1. [TODO] Duhet te praktikoj me shume (2026-04-24 14:57:27)\n2. [TODO] Sot mesuam workflow dhe JSON (2026-04-29 14:52:37)\n3. [TODO] Sot mesuam AI Agents workflow (2026-04-29 14:55:37)\n4. [TODO] Plan mesimi per Python functions u krijua. (2026-05-15 15:55:39)\n5. [TODO] Plan mesimi per AI Agents u krijua. (2026-05-15 15:57:18)\n6. [TODO] Sot mesova JSON (2026-05-15 15:59:37)\n7. [TODO] Sot mesova AI Agents (2026-05-15 15:59:52)\n8. [TODO] Ushtrime per AI Agents (2026-05-15 16:01:17)\n9. [TODO] Sot mesuam workflow dhe JSON (2026-05-15 16:06:59)\n10. [TODO] Plan mesimi per Python functions u krijua. (2026-06-16 19:21:34)\n11. [TODO] ushtro funksionet (2026-06-16 19:24:31)\n12. [TODO] detyr per AI Agents (2026-06-16 19:25:03)\n13. [TODO] Sot mesuam workflow dhe JSON (2026-06-16 19:30:29)\n14. [TODO] Sot mesuam workflow dhe JSON (2026-06-17 12:06:44)\n15. [TODO] ushtro funksionet (2026-06-23 19:37:01)"
+    }
+  },
+  {
+    "timestamp": "2026-06-23 19:37:08",
+    "input": "kontrollo tekstin: Une po mesoj AI Agents",
+    "response": {
+      "intent": "check_text",
+      "tool_used": "text_checker_tool",
+      "plan": [
+        "Lexo tekstin",
+        "Numero fjalet",
+        "Llogarit statistika"
+      ],
+      "result": "Numri i fjaleve: 5\nNumri i karaktereve: 22\nGjatesia mesatare e fjales: 4.4"
+    }
+  },
+  {
+    "timestamp": "2026-06-23 19:37:09",
+    "input": "llogarit 25 * 4",
+    "response": {
+      "intent": "math",
+      "tool_used": "calculator_tool",
+      "plan": [
+        "Nxirr shprehjen matematike",
+        "Verifiko karakteret",
+        "Llogarit rezultatin"
+      ],
+      "result": 100
+    }
+  },
+  {
+    "timestamp": "2026-06-23 19:37:16",
+    "input": "23 * 9",
+    "response": {
+      "intent": "general",
+      "tool_used": null,
+      "plan": [],
+      "result": "Nuk e kuptova kerkesen. Shkruaj 'help' per komandat."
+    }
+  },
+  {
+    "timestamp": "2026-06-23 19:37:21",
+    "input": "help",
+    "response": {
+      "intent": "help",
+      "tool_used": null,
+      "plan": [],
+      "result": "Provo keto komanda:\n- planifiko: meso Python per provim\n- shto detyre: ushtro funksionet\n- ruaj shenim: perserit AI Agents\n- shfaq detyrat\n- shfaq shenimet\n- kontrollo tekstin: Une po mesoj AI Agents\n- llogarit 25 * 4\n- history\n- exit"
+    }
+  },
+  {
+    "timestamp": "2026-06-23 19:37:30",
+    "input": "ruaj shenim: perserit AI Agents",
+    "response": {
+      "intent": "add_task",
+      "tool_used": "add_note_tool",
+      "plan": [
+        "Lexo tekstin pas ':'",
+        "Ruaje shenimin ne notes.json",
+        "Kthe konfirmim"
+      ],
+      "result": "Shenimi u ruajt: perserit AI Agents"
+    }
+  },
+  {
+    "timestamp": "2026-06-23 19:37:47",
+    "input": "help",
+    "response": {
+      "intent": "help",
+      "tool_used": null,
+      "plan": [],
+      "result": "Provo keto komanda:\n- planifiko: meso Python per provim\n- shto detyre: ushtro funksionet\n- ruaj shenim: perserit AI Agents\n- shfaq detyrat\n- shfaq shenimet\n- kontrollo tekstin: Une po mesoj AI Agents\n- llogarit 25 * 4\n- history\n- exit"
+    }
+  },
+  {
+    "timestamp": "2026-06-23 19:37:48",
+    "input": "llogarit 25 * 4",
+    "response": {
+      "intent": "math",
+      "tool_used": "calculator_tool",
+      "plan": [
+        "Nxirr shprehjen matematike",
+        "Verifiko karakteret",
+        "Llogarit rezultatin"
+      ],
+      "result": 100
+    }
+  },
+  {
+    "timestamp": "2026-06-23 19:37:49",
+    "input": "kontrollo tekstin: Une po mesoj AI Agents",
+    "response": {
+      "intent": "check_text",
+      "tool_used": "text_checker_tool",
+      "plan": [
+        "Lexo tekstin",
+        "Numero fjalet",
+        "Llogarit statistika"
+      ],
+      "result": "Numri i fjaleve: 5\nNumri i karaktereve: 22\nGjatesia mesatare e fjales: 4.4"
+    }
+  },
+  {
+    "timestamp": "2026-06-23 19:37:49",
+    "input": "shfaq detyrat",
+    "response": {
+      "intent": "show_tasks",
+      "tool_used": "show_notes_tool",
+      "plan": [
+        "Lexo notes.json",
+        "Formatizo listen",
+        "Shfaq rezultatin"
+      ],
+      "result": "1. [TODO] Duhet te praktikoj me shume (2026-04-24 14:57:27)\n2. [TODO] Sot mesuam workflow dhe JSON (2026-04-29 14:52:37)\n3. [TODO] Sot mesuam AI Agents workflow (2026-04-29 14:55:37)\n4. [TODO] Plan mesimi per Python functions u krijua. (2026-05-15 15:55:39)\n5. [TODO] Plan mesimi per AI Agents u krijua. (2026-05-15 15:57:18)\n6. [TODO] Sot mesova JSON (2026-05-15 15:59:37)\n7. [TODO] Sot mesova AI Agents (2026-05-15 15:59:52)\n8. [TODO] Ushtrime per AI Agents (2026-05-15 16:01:17)\n9. [TODO] Sot mesuam workflow dhe JSON (2026-05-15 16:06:59)\n10. [TODO] Plan mesimi per Python functions u krijua. (2026-06-16 19:21:34)\n11. [TODO] ushtro funksionet (2026-06-16 19:24:31)\n12. [TODO] detyr per AI Agents (2026-06-16 19:25:03)\n13. [TODO] Sot mesuam workflow dhe JSON (2026-06-16 19:30:29)\n14. [TODO] Sot mesuam workflow dhe JSON (2026-06-17 12:06:44)\n15. [TODO] ushtro funksionet (2026-06-23 19:37:01)\n16. [TODO] perserit AI Agents (2026-06-23 19:37:30)"
+    }
+  },
+  {
+    "timestamp": "2026-06-23 19:37:49",
+    "input": "shto detyre: ushtro funksionet",
+    "response": {
+      "intent": "add_task",
+      "tool_used": "add_note_tool",
+      "plan": [
+        "Lexo tekstin pas ':'",
+        "Ruaje shenimin ne notes.json",
+        "Kthe konfirmim"
+      ],
+      "result": "Shenimi u ruajt: ushtro funksionet"
+    }
+  },
+  {
+    "timestamp": "2026-06-23 19:37:50",
+    "input": "planifiko: meso Python dhe AI Agents",
+    "response": {
+      "intent": "plan",
+      "tool_used": "planner_tool",
+      "plan": [
+        "Merr qellimin",
+        "Krijo hapa",
+        "Kthe planin final"
+      ],
+      "result": "1. Percakto qellimin: meso Python dhe AI Agents\n2. Ndaje qellimin ne hapa te vegjel.\n3. Zgjidh tool-in ose veprimin per secilin hap.\n4. Ekzekuto hapat me radhe.\n5. Kontrollo rezultatin dhe permireso nese duhet."
+    }
+  },
+  {
+    "timestamp": "2026-06-23 19:37:51",
+    "input": "help",
+    "response": {
+      "intent": "help",
+      "tool_used": null,
+      "plan": [],
+      "result": "Provo keto komanda:\n- planifiko: meso Python per provim\n- shto detyre: ushtro funksionet\n- ruaj shenim: perserit AI Agents\n- shfaq detyrat\n- shfaq shenimet\n- kontrollo tekstin: Une po mesoj AI Agents\n- llogarit 25 * 4\n- history\n- exit"
+    }
+  },
+  {
+    "timestamp": "2026-06-24 12:25:12",
+    "input": "help",
+    "response": {
+      "intent": "help",
+      "tool_used": null,
+      "plan": [],
+      "result": "Provo keto komanda:\n- planifiko: meso Python per provim\n- shto detyre: ushtro funksionet\n- ruaj shenim: perserit AI Agents\n- shfaq detyrat\n- shfaq shenimet\n- kontrollo tekstin: Une po mesoj AI Agents\n- llogarit 25 * 4\n- history\n- exit"
+    }
+  },
+  {
+    "timestamp": "2026-06-24 12:25:16",
+    "input": "planifiko: meso Python dhe AI Agents",
+    "response": {
+      "intent": "plan",
+      "tool_used": "planner_tool",
+      "plan": [
+        "Merr qellimin",
+        "Krijo hapa",
+        "Kthe planin final"
+      ],
+      "result": "1. Percakto qellimin: meso Python dhe AI Agents\n2. Ndaje qellimin ne hapa te vegjel.\n3. Zgjidh tool-in ose veprimin per secilin hap.\n4. Ekzekuto hapat me radhe.\n5. Kontrollo rezultatin dhe permireso nese duhet."
+    }
+  },
+  {
+    "timestamp": "2026-06-24 12:25:18",
+    "input": "shto detyre: ushtro funksionet",
+    "response": {
+      "intent": "add_task",
+      "tool_used": "add_note_tool",
+      "plan": [
+        "Lexo tekstin pas ':'",
+        "Ruaje shenimin ne notes.json",
+        "Kthe konfirmim"
+      ],
+      "result": "Shenimi u ruajt: ushtro funksionet"
+    }
+  },
+  {
+    "timestamp": "2026-06-24 12:25:21",
+    "input": "shfaq detyrat",
+    "response": {
+      "intent": "show_tasks",
+      "tool_used": "show_notes_tool",
+      "plan": [
+        "Lexo notes.json",
+        "Formatizo listen",
+        "Shfaq rezultatin"
+      ],
+      "result": "1. [TODO] Duhet te praktikoj me shume (2026-04-24 14:57:27)\n2. [TODO] Sot mesuam workflow dhe JSON (2026-04-29 14:52:37)\n3. [TODO] Sot mesuam AI Agents workflow (2026-04-29 14:55:37)\n4. [TODO] Plan mesimi per Python functions u krijua. (2026-05-15 15:55:39)\n5. [TODO] Plan mesimi per AI Agents u krijua. (2026-05-15 15:57:18)\n6. [TODO] Sot mesova JSON (2026-05-15 15:59:37)\n7. [TODO] Sot mesova AI Agents (2026-05-15 15:59:52)\n8. [TODO] Ushtrime per AI Agents (2026-05-15 16:01:17)\n9. [TODO] Sot mesuam workflow dhe JSON (2026-05-15 16:06:59)\n10. [TODO] Plan mesimi per Python functions u krijua. (2026-06-16 19:21:34)\n11. [TODO] ushtro funksionet (2026-06-16 19:24:31)\n12. [TODO] detyr per AI Agents (2026-06-16 19:25:03)\n13. [TODO] Sot mesuam workflow dhe JSON (2026-06-16 19:30:29)\n14. [TODO] Sot mesuam workflow dhe JSON (2026-06-17 12:06:44)\n15. [TODO] ushtro funksionet (2026-06-23 19:37:01)\n16. [TODO] perserit AI Agents (2026-06-23 19:37:30)\n17. [TODO] ushtro funksionet (2026-06-23 19:37:49)\n18. [TODO] ushtro funksionet (2026-06-24 12:25:18)"
+    }
+  },
+  {
+    "timestamp": "2026-06-24 12:25:39",
+    "input": "ndihme",
+    "response": {
+      "intent": "help",
+      "tool_used": null,
+      "plan": [],
+      "result": "Provo keto komanda:\n- planifiko: meso Python per provim\n- shto detyre: ushtro funksionet\n- ruaj shenim: perserit AI Agents\n- shfaq detyrat\n- shfaq shenimet\n- kontrollo tekstin: Une po mesoj AI Agents\n- llogarit 25 * 4\n- history\n- exit"
+    }
+  },
+  {
+    "timestamp": "2026-06-24 12:25:52",
+    "input": "planifiko: meso Java",
+    "response": {
+      "intent": "plan",
+      "tool_used": "planner_tool",
+      "plan": [
+        "Merr qellimin",
+        "Krijo hapa",
+        "Kthe planin final"
+      ],
+      "result": "1. Percakto qellimin: meso Java\n2. Ndaje qellimin ne hapa te vegjel.\n3. Zgjidh tool-in ose veprimin per secilin hap.\n4. Ekzekuto hapat me radhe.\n5. Kontrollo rezultatin dhe permireso nese duhet."
+    }
+  },
+  {
+    "timestamp": "2026-06-25 15:25:42",
+    "input": "planifiko: meso Python dhe AI Agents",
+    "response": {
+      "intent": "plan",
+      "tool_used": "planner_tool",
+      "plan": [
+        "Merr qellimin",
+        "Krijo hapa",
+        "Kthe planin final"
+      ],
+      "result": "1. Percakto qellimin: meso Python dhe AI Agents\n2. Ndaje qellimin ne hapa te vegjel.\n3. Zgjidh tool-in ose veprimin per secilin hap.\n4. Ekzekuto hapat me radhe.\n5. Kontrollo rezultatin dhe permireso nese duhet."
+    }
+  },
+  {
+    "timestamp": "2026-06-25 15:25:44",
+    "input": "shto detyre: ushtro funksionet",
+    "response": {
+      "intent": "add_task",
+      "tool_used": "add_note_tool",
+      "plan": [
+        "Lexo tekstin pas ':'",
+        "Ruaje shenimin ne notes.json",
+        "Kthe konfirmim"
+      ],
+      "result": "Shenimi u ruajt: ushtro funksionet"
+    }
+  },
+  {
+    "timestamp": "2026-06-25 15:25:45",
+    "input": "shfaq detyrat",
+    "response": {
+      "intent": "show_tasks",
+      "tool_used": "show_notes_tool",
+      "plan": [
+        "Lexo notes.json",
+        "Formatizo listen",
+        "Shfaq rezultatin"
+      ],
+      "result": "1. [TODO] Duhet te praktikoj me shume (2026-04-24 14:57:27)\n2. [TODO] Sot mesuam workflow dhe JSON (2026-04-29 14:52:37)\n3. [TODO] Sot mesuam AI Agents workflow (2026-04-29 14:55:37)\n4. [TODO] Plan mesimi per Python functions u krijua. (2026-05-15 15:55:39)\n5. [TODO] Plan mesimi per AI Agents u krijua. (2026-05-15 15:57:18)\n6. [TODO] Sot mesova JSON (2026-05-15 15:59:37)\n7. [TODO] Sot mesova AI Agents (2026-05-15 15:59:52)\n8. [TODO] Ushtrime per AI Agents (2026-05-15 16:01:17)\n9. [TODO] Sot mesuam workflow dhe JSON (2026-05-15 16:06:59)\n10. [TODO] Plan mesimi per Python functions u krijua. (2026-06-16 19:21:34)\n11. [TODO] ushtro funksionet (2026-06-16 19:24:31)\n12. [TODO] detyr per AI Agents (2026-06-16 19:25:03)\n13. [TODO] Sot mesuam workflow dhe JSON (2026-06-16 19:30:29)\n14. [TODO] Sot mesuam workflow dhe JSON (2026-06-17 12:06:44)\n15. [TODO] ushtro funksionet (2026-06-23 19:37:01)\n16. [TODO] perserit AI Agents (2026-06-23 19:37:30)\n17. [TODO] ushtro funksionet (2026-06-23 19:37:49)\n18. [TODO] ushtro funksionet (2026-06-24 12:25:18)\n19. [TODO] ushtro funksionet (2026-06-25 15:25:44)"
+    }
+  },
+  {
+    "timestamp": "2026-06-25 15:25:46",
+    "input": "kontrollo tekstin: Une po mesoj AI Agents",
+    "response": {
+      "intent": "check_text",
+      "tool_used": "text_checker_tool",
+      "plan": [
+        "Lexo tekstin",
+        "Numero fjalet",
+        "Llogarit statistika"
+      ],
+      "result": "Numri i fjaleve: 5\nNumri i karaktereve: 22\nGjatesia mesatare e fjales: 4.4"
+    }
+  },
+  {
+    "timestamp": "2026-06-25 15:25:46",
+    "input": "llogarit 25 * 4",
+    "response": {
+      "intent": "math",
+      "tool_used": "calculator_tool",
+      "plan": [
+        "Nxirr shprehjen matematike",
+        "Verifiko karakteret",
+        "Llogarit rezultatin"
+      ],
+      "result": 100
+    }
+  },
+  {
+    "timestamp": "2026-06-25 15:25:47",
+    "input": "help",
+    "response": {
+      "intent": "help",
+      "tool_used": null,
+      "plan": [],
+      "result": "Provo keto komanda:\n- planifiko: meso Python per provim\n- shto detyre: ushtro funksionet\n- ruaj shenim: perserit AI Agents\n- shfaq detyrat\n- shfaq shenimet\n- kontrollo tekstin: Une po mesoj AI Agents\n- llogarit 25 * 4\n- history\n- exit"
+    }
+  },
+  {
+    "timestamp": "2026-06-29 18:14:47",
+    "input": "planifiko",
+    "response": {
+      "intent": "general",
+      "tool_used": null,
+      "plan": [],
+      "result": "Nuk e kuptova kerkesen. Shkruaj 'help' per komandat."
+    }
+  },
+  {
+    "timestamp": "2026-06-29 18:14:52",
+    "input": "planifiko: meso Python dhe AI Agents",
+    "response": {
+      "intent": "plan",
+      "tool_used": "planner_tool",
+      "plan": [
+        "Merr qellimin",
+        "Krijo hapa",
+        "Kthe planin final"
+      ],
+      "result": "1. Percakto qellimin: meso Python dhe AI Agents\n2. Ndaje qellimin ne hapa te vegjel.\n3. Zgjidh tool-in ose veprimin per secilin hap.\n4. Ekzekuto hapat me radhe.\n5. Kontrollo rezultatin dhe permireso nese duhet."
+    }
+  },
+  {
+    "timestamp": "2026-06-29 18:14:54",
+    "input": "shto detyre: ushtro funksionet",
+    "response": {
+      "intent": "add_task",
+      "tool_used": "add_note_tool",
+      "plan": [
+        "Lexo tekstin pas ':'",
+        "Ruaje shenimin ne notes.json",
+        "Kthe konfirmim"
+      ],
+      "result": "Shenimi u ruajt: ushtro funksionet"
+    }
+  },
+  {
+    "timestamp": "2026-06-29 18:14:55",
+    "input": "shfaq detyrat",
+    "response": {
+      "intent": "show_tasks",
+      "tool_used": "show_notes_tool",
+      "plan": [
+        "Lexo notes.json",
+        "Formatizo listen",
+        "Shfaq rezultatin"
+      ],
+      "result": "1. [TODO] Duhet te praktikoj me shume (2026-04-24 14:57:27)\n2. [TODO] Sot mesuam workflow dhe JSON (2026-04-29 14:52:37)\n3. [TODO] Sot mesuam AI Agents workflow (2026-04-29 14:55:37)\n4. [TODO] Plan mesimi per Python functions u krijua. (2026-05-15 15:55:39)\n5. [TODO] Plan mesimi per AI Agents u krijua. (2026-05-15 15:57:18)\n6. [TODO] Sot mesova JSON (2026-05-15 15:59:37)\n7. [TODO] Sot mesova AI Agents (2026-05-15 15:59:52)\n8. [TODO] Ushtrime per AI Agents (2026-05-15 16:01:17)\n9. [TODO] Sot mesuam workflow dhe JSON (2026-05-15 16:06:59)\n10. [TODO] Plan mesimi per Python functions u krijua. (2026-06-16 19:21:34)\n11. [TODO] ushtro funksionet (2026-06-16 19:24:31)\n12. [TODO] detyr per AI Agents (2026-06-16 19:25:03)\n13. [TODO] Sot mesuam workflow dhe JSON (2026-06-16 19:30:29)\n14. [TODO] Sot mesuam workflow dhe JSON (2026-06-17 12:06:44)\n15. [TODO] ushtro funksionet (2026-06-23 19:37:01)\n16. [TODO] perserit AI Agents (2026-06-23 19:37:30)\n17. [TODO] ushtro funksionet (2026-06-23 19:37:49)\n18. [TODO] ushtro funksionet (2026-06-24 12:25:18)\n19. [TODO] ushtro funksionet (2026-06-25 15:25:44)\n20. [TODO] ushtro funksionet (2026-06-29 18:14:54)"
+    }
+  },
+  {
+    "timestamp": "2026-06-29 18:14:56",
+    "input": "kontrollo tekstin: Une po mesoj AI Agents",
+    "response": {
+      "intent": "check_text",
+      "tool_used": "text_checker_tool",
+      "plan": [
+        "Lexo tekstin",
+        "Numero fjalet",
+        "Llogarit statistika"
+      ],
+      "result": "Numri i fjaleve: 5\nNumri i karaktereve: 22\nGjatesia mesatare e fjales: 4.4"
+    }
+  },
+  {
+    "timestamp": "2026-06-29 18:14:57",
+    "input": "llogarit 25 * 4",
+    "response": {
+      "intent": "math",
+      "tool_used": "calculator_tool",
+      "plan": [
+        "Nxirr shprehjen matematike",
+        "Verifiko karakteret",
+        "Llogarit rezultatin"
+      ],
+      "result": 100
+    }
+  },
+  {
+    "timestamp": "2026-06-29 18:14:58",
+    "input": "help",
+    "response": {
+      "intent": "help",
+      "tool_used": null,
+      "plan": [],
+      "result": "Provo keto komanda:\n- planifiko: meso Python per provim\n- shto detyre: ushtro funksionet\n- ruaj shenim: perserit AI Agents\n- shfaq detyrat\n- shfaq shenimet\n- kontrollo tekstin: Une po mesoj AI Agents\n- llogarit 25 * 4\n- history\n- exit"
+    }
   }
 ]

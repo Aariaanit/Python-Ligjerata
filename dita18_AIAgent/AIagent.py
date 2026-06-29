@@ -1,13 +1,11 @@
 from datetime import datetime
 
-
 history = []
-
 
 def detect_intent(user_input):
     text = user_input.lower().strip()
 
-    if text in {"exit", "quit", "dal"}:
+    if text in {"exit", "quit", "dal", "mbyll", "shko", "largohu", "bye", "goodbye", "see you"}:
         return "exit"
 
     if "pershendetje" in text or "hello" in text or "hi" in text:
@@ -16,28 +14,24 @@ def detect_intent(user_input):
     if text.startswith("numero fjalet:"):
         return "word_count"
 
-    if "llogarit" in text or any(symbol in text for symbol in ["+", "-", "*", "/"]):
+    if "llogarit" in text or any(symbol in text for symbol in ["+", "-", "*", "/", "(", ")"]):
         return "math"
 
     return "general"
-
 
 def calculator_tool(expression):
     allowed_chars = "0123456789+-*/(). "
 
     if not all(char in allowed_chars for char in expression):
         return "Shprehja permban karaktere qe nuk lejohen."
-
     try:
         return eval(expression, {"__builtins__": {}}, {})
     except Exception as error:
         return f"Gabim ne llogaritje: {error}"
 
-
 def word_count_tool(text):
     words = text.split()
     return len(words)
-
 
 def add_to_history(user_input, response):
     history.append(
@@ -47,7 +41,6 @@ def add_to_history(user_input, response):
             "response": response,
         }
     )
-
 
 def agent_response(user_input):
     intent = detect_intent(user_input)

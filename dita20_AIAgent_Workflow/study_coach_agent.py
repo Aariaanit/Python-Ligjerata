@@ -22,7 +22,6 @@ def load_json_file(file_path):
 
     return []
 
-
 def save_json_file(file_path, data):
     with open(file_path, "w", encoding="utf-8") as file:
         json.dump(data, file, indent=2, ensure_ascii=False)

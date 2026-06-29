@@ -2,7 +2,7 @@ import re
 
 
 txt = "Shkolla Digjitale Prizren"
-x = re.search("^S.*Pri.*n$", txt)
+x = re.search("^S.*Pri$", txt)
  
 if x:
   print("YES! We have a match!")

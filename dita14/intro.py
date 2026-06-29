@@ -2,6 +2,9 @@
 
 import pandas as pd
 
+
+print(pd.__version__)
+
 mydataset = {
   'Programing Language': ["PHP", "SQL", "Python"],
   'years': [3, 7, 2]
@@ -11,11 +14,7 @@ myvar = pd.DataFrame(mydataset)
 
 print(myvar)
 
-
-print(pd.__version__)
-
 #Panda Series
-
 a = [1, 7, 2]
 
 myvar = pd.Series(a)
@@ -23,9 +22,9 @@ myvar = pd.Series(a)
 print(myvar)
 
 
-a = [1, 7, 2]
+a = [1, 7, 2, 5]
 
-myvar = pd.Series(a, index = ["x", "y", "z"])
+myvar = pd.Series(a, index = ["x", "y", "z", "w"])
 
 print(myvar)
 

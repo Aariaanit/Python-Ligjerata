@@ -96,5 +96,502 @@
     "intent": "general",
     "tool_used": null,
     "result": "Nuk e kuptova kerkesen. Shkruaj 'help' per komandat."
+  },
+  {
+    "timestamp": "2026-05-15 15:58:12",
+    "input": "kontrollo progresin",
+    "intent": "general",
+    "tool_used": null,
+    "result": "Nuk e kuptova kerkesen. Shkruaj 'help' per komandat."
+  },
+  {
+    "timestamp": "2026-05-15 15:58:22",
+    "input": "help",
+    "intent": "help",
+    "tool_used": null,
+    "result": "Komandat:\n- emri: Arianit\n- status\n- mision\n- pergjigje: funksioni merr input dhe kthen rezultat\n- quiz\n- quiz: json\n- inventar\n- dyqan\n- blej: kafe\n- pushim\n- history\n- exit"
+  },
+  {
+    "timestamp": "2026-05-15 16:08:40",
+    "input": "exit",
+    "intent": "exit",
+    "tool_used": null,
+    "result": "Duke e mbyllur Quest Agent. Shihemi ne misionin tjeter!"
+  },
+  {
+    "timestamp": "2026-05-15 16:08:54",
+    "input": "help",
+    "intent": "help",
+    "tool_used": null,
+    "result": "Komandat:\n- emri: Arianit\n- status\n- mision\n- pergjigje: funksioni merr input dhe kthen rezultat\n- quiz\n- quiz: json\n- inventar\n- dyqan\n- blej: kafe\n- pushim\n- history\n- exit"
+  },
+  {
+    "timestamp": "2026-05-15 16:09:23",
+    "input": "ermi: Sedat",
+    "intent": "general",
+    "tool_used": null,
+    "result": "Nuk e kuptova kerkesen. Shkruaj 'help' per komandat."
+  },
+  {
+    "timestamp": "2026-05-15 16:09:35",
+    "input": "emri: Sedat",
+    "intent": "set_name",
+    "tool_used": "set_name_tool",
+    "result": "Mire se erdhe ne Quest Agent, Sedat."
+  },
+  {
+    "timestamp": "2026-05-15 16:09:48",
+    "input": "help",
+    "intent": "help",
+    "tool_used": null,
+    "result": "Komandat:\n- emri: Arianit\n- status\n- mision\n- pergjigje: funksioni merr input dhe kthen rezultat\n- quiz\n- quiz: json\n- inventar\n- dyqan\n- blej: kafe\n- pushim\n- history\n- exit"
+  },
+  {
+    "timestamp": "2026-05-15 16:09:54",
+    "input": "status",
+    "intent": "status",
+    "tool_used": "status_tool",
+    "result": "Lojtari: Sedat\nLevel: 1\nXP: 20/100\nEnergji: 100\nCoins: 10\nMision aktiv: asnje\nMisione te perfunduara: 0"
+  },
+  {
+    "timestamp": "2026-05-15 16:10:22",
+    "input": "mision",
+    "intent": "new_mission",
+    "tool_used": "new_mission_tool",
+    "result": "Mision i ri: Porta e Python-it\nTema: Python basics\nDetyra: Shpjego cfare ben nje funksion ne Python.\nKur te jesh gati shkruaj: pergjigje: ..."
+  },
+  {
+    "timestamp": "2026-05-15 16:10:59",
+    "input": "pergjigje: nje funksion ne python e shkurton kodin",
+    "intent": "mission_answer",
+    "tool_used": "mission_answer_tool",
+    "result": "Misioni u perfundua: Porta e Python-it\n+35 XP\n+10 coins\nItem i ri: python_key"
+  },
+  {
+    "timestamp": "2026-05-15 16:13:12",
+    "input": "mision",
+    "intent": "new_mission",
+    "tool_used": "new_mission_tool",
+    "result": "Mision i ri: Ura e Workflow-it\nTema: Workflow\nDetyra: Ndaje nje qellim ne 3 hapa te qarte.\nKur te jesh gati shkruaj: pergjigje: ..."
+  },
+  {
+    "timestamp": "2026-05-15 16:14:19",
+    "input": "pergjigjje: Sedati eshte djal i mire",
+    "intent": "general",
+    "tool_used": null,
+    "result": "Nuk e kuptova kerkesen. Shkruaj 'help' per komandat."
+  },
+  {
+    "timestamp": "2026-05-15 16:14:27",
+    "input": "mision",
+    "intent": "new_mission",
+    "tool_used": "new_mission_tool",
+    "result": "Ke nje mision aktiv.\nUra e Workflow-it: Ndaje nje qellim ne 3 hapa te qarte.\nShkruaj: pergjigje: ..."
+  },
+  {
+    "timestamp": "2026-05-15 16:15:21",
+    "input": "pergjigje: Workflow na tregon radhet dhe planin per qellimin qe deshirojme te arrim",
+    "intent": "mission_answer",
+    "tool_used": "mission_answer_tool",
+    "result": "Misioni u perfundua: Ura e Workflow-it\n+70 XP\n+25 coins\nItem i ri: workflow_map\nLevel up! Tani je level 2."
+  },
+  {
+    "timestamp": "2026-05-15 16:16:42",
+    "input": "mision",
+    "intent": "new_mission",
+    "tool_used": "new_mission_tool",
+    "result": "Mision i ri: Laboratori i Agentit\nTema: AI Agents\nDetyra: Pershkruaj dallimin mes intent-it dhe tool-it.\nKur te jesh gati shkruaj: pergjigje: ..."
+  },
+  {
+    "timestamp": "2026-05-15 16:16:48",
+    "input": "pergjigje:",
+    "intent": "mission_answer",
+    "tool_used": "mission_answer_tool",
+    "result": "Pergjigjja eshte bosh. Shkruaj dicka pas ':'"
+  },
+  {
+    "timestamp": "2026-05-15 16:16:58",
+    "input": "pergjigje: ...",
+    "intent": "mission_answer",
+    "tool_used": "mission_answer_tool",
+    "result": "Pergjigjja eshte pak e shkurter.\nProvo perseri per misionin: Pershkruaj dallimin mes intent-it dhe tool-it."
+  },
+  {
+    "timestamp": "2026-05-15 16:17:07",
+    "input": "pergjigje: ...hap",
+    "intent": "mission_answer",
+    "tool_used": "mission_answer_tool",
+    "result": "Pergjigjja eshte pak e shkurter.\nProvo perseri per misionin: Pershkruaj dallimin mes intent-it dhe tool-it."
+  },
+  {
+    "timestamp": "2026-05-15 16:17:28",
+    "input": "pergjigje: hap qellim radhe plan",
+    "intent": "mission_answer",
+    "tool_used": "mission_answer_tool",
+    "result": "Misioni u perfundua: Laboratori i Agentit\n+60 XP\n+20 coins\nItem i ri: agent_core"
+  },
+  {
+    "timestamp": "2026-05-15 16:18:26",
+    "input": "pergjigje:",
+    "intent": "mission_answer",
+    "tool_used": "mission_answer_tool",
+    "result": "Nuk ke mision aktiv. Shkruaj 'mision' per te nisur nje."
+  },
+  {
+    "timestamp": "2026-05-15 16:18:29",
+    "input": "help",
+    "intent": "help",
+    "tool_used": null,
+    "result": "Komandat:\n- emri: Arianit\n- status\n- mision\n- pergjigje: funksioni merr input dhe kthen rezultat\n- quiz\n- quiz: json\n- inventar\n- dyqan\n- blej: kafe\n- pushim\n- history\n- exit"
+  },
+  {
+    "timestamp": "2026-05-15 16:18:36",
+    "input": "dyqan",
+    "intent": "shop",
+    "tool_used": "shop_tool",
+    "result": "Dyqani:\n- kafe: 10 coins, rikthen 20 energji\n- libri: 30 coins, jep 35 XP\nBli me: blej: kafe ose blej: libri"
+  },
+  {
+    "timestamp": "2026-05-15 16:18:50",
+    "input": "blej: kafe",
+    "intent": "buy",
+    "tool_used": "buy_tool",
+    "result": "Bleve kafe. Energji +20."
+  },
+  {
+    "timestamp": "2026-05-15 16:19:00",
+    "input": "status",
+    "intent": "status",
+    "tool_used": "status_tool",
+    "result": "Lojtari: Sedat\nLevel: 2\nXP: 85/200\nEnergji: 100\nCoins: 55\nMision aktiv: asnje\nMisione te perfunduara: 3"
+  },
+  {
+    "timestamp": "2026-05-15 16:19:21",
+    "input": "help",
+    "intent": "help",
+    "tool_used": null,
+    "result": "Komandat:\n- emri: Arianit\n- status\n- mision\n- pergjigje: funksioni merr input dhe kthen rezultat\n- quiz\n- quiz: json\n- inventar\n- dyqan\n- blej: kafe\n- pushim\n- history\n- exit"
+  },
+  {
+    "timestamp": "2026-05-15 16:19:25",
+    "input": "pushim",
+    "intent": "rest",
+    "tool_used": "rest_tool",
+    "result": "Pushove pak. Energji +30."
+  },
+  {
+    "timestamp": "2026-05-15 16:19:33",
+    "input": "status",
+    "intent": "status",
+    "tool_used": "status_tool",
+    "result": "Lojtari: Sedat\nLevel: 2\nXP: 85/200\nEnergji: 100\nCoins: 55\nMision aktiv: asnje\nMisione te perfunduara: 3"
+  },
+  {
+    "timestamp": "2026-05-15 16:19:39",
+    "input": "quiz",
+    "intent": "quiz",
+    "tool_used": "quiz_tool",
+    "result": "Pyetje: Si quhet qellimi i kuptuar nga input-i i perdoruesit?\nHint: Funksioni detect_intent e kthen kete.\nPergjigju me: quiz: ..."
+  },
+  {
+    "timestamp": "2026-05-15 16:20:03",
+    "input": "Pergjigju me: quiz:Intent",
+    "intent": "general",
+    "tool_used": null,
+    "result": "Nuk e kuptova kerkesen. Shkruaj 'help' per komandat."
+  },
+  {
+    "timestamp": "2026-05-15 16:21:02",
+    "input": "quiz: Intent",
+    "intent": "quiz_answer",
+    "tool_used": "quiz_answer_tool",
+    "result": "Sakte! +20 XP dhe +5 coins."
+  },
+  {
+    "timestamp": "2026-05-15 16:21:08",
+    "input": "quiz",
+    "intent": "quiz",
+    "tool_used": "quiz_tool",
+    "result": "Pyetje: Cili format perdoret shpesh per te ruajtur te dhena ne file?\nHint: E ke perdorur ne ditet 19 dhe 20.\nPergjigju me: quiz: ..."
+  },
+  {
+    "timestamp": "2026-05-15 16:21:16",
+    "input": "json",
+    "intent": "general",
+    "tool_used": null,
+    "result": "Nuk e kuptova kerkesen. Shkruaj 'help' per komandat."
+  },
+  {
+    "timestamp": "2026-05-15 16:21:23",
+    "input": "quiz: json",
+    "intent": "quiz_answer",
+    "tool_used": "quiz_answer_tool",
+    "result": "Sakte! +20 XP dhe +5 coins."
+  },
+  {
+    "timestamp": "2026-05-15 16:21:43",
+    "input": "status",
+    "intent": "status",
+    "tool_used": "status_tool",
+    "result": "Lojtari: Sedat\nLevel: 2\nXP: 125/200\nEnergji: 100\nCoins: 65\nMision aktiv: asnje\nMisione te perfunduara: 3"
+  },
+  {
+    "timestamp": "2026-05-15 16:21:58",
+    "input": "mision",
+    "intent": "new_mission",
+    "tool_used": "new_mission_tool",
+    "result": "Mision i ri: Arkiva JSON\nTema: JSON files\nDetyra: Trego pse JSON perdoret per ruajtje te dhenash.\nKur te jesh gati shkruaj: pergjigje: ..."
+  },
+  {
+    "timestamp": "2026-05-15 16:22:57",
+    "input": "pergjigje: Json perdoret per ruajtjen e te dhenave i ngjashem sikurse Database por jo e njejt",
+    "intent": "mission_answer",
+    "tool_used": "mission_answer_tool",
+    "result": "Misioni u perfundua: Arkiva JSON\n+45 XP\n+15 coins\nItem i ri: archive_badge"
+  },
+  {
+    "timestamp": "2026-05-15 16:23:04",
+    "input": "quiz",
+    "intent": "quiz",
+    "tool_used": "quiz_tool",
+    "result": "Pyetje: Si quhet qellimi i kuptuar nga input-i i perdoruesit?\nHint: Funksioni detect_intent e kthen kete.\nPergjigju me: quiz: ..."
+  },
+  {
+    "timestamp": "2026-05-15 16:23:17",
+    "input": "quiz: Intent",
+    "intent": "quiz_answer",
+    "tool_used": "quiz_answer_tool",
+    "result": "Sakte! +20 XP dhe +5 coins."
+  },
+  {
+    "timestamp": "2026-05-15 16:23:20",
+    "input": "quiz",
+    "intent": "quiz",
+    "tool_used": "quiz_tool",
+    "result": "Pyetje: Cili format perdoret shpesh per te ruajtur te dhena ne file?\nHint: E ke perdorur ne ditet 19 dhe 20.\nPergjigju me: quiz: ..."
+  },
+  {
+    "timestamp": "2026-05-15 16:23:33",
+    "input": "quiz: Json",
+    "intent": "quiz_answer",
+    "tool_used": "quiz_answer_tool",
+    "result": "Sakte! +20 XP dhe +5 coins.\nLevel up! Tani je level 3."
+  },
+  {
+    "timestamp": "2026-05-15 16:23:38",
+    "input": "mision",
+    "intent": "new_mission",
+    "tool_used": "new_mission_tool",
+    "result": "I ke perfunduar te gjitha misionet. Provo quiz per XP ekstra."
+  },
+  {
+    "timestamp": "2026-05-15 16:24:06",
+    "input": "status",
+    "intent": "status",
+    "tool_used": "status_tool",
+    "result": "Lojtari: Sedat\nLevel: 3\nXP: 10/300\nEnergji: 100\nCoins: 90\nMision aktiv: asnje\nMisione te perfunduara: 4"
+  },
+  {
+    "timestamp": "2026-06-18 19:23:49",
+    "input": "help",
+    "intent": "help",
+    "tool_used": null,
+    "result": "Komandat:\n- emri: Arianit\n- status\n- mision\n- pergjigje: funksioni merr input dhe kthen rezultat\n- quiz\n- quiz: json\n- inventar\n- dyqan\n- blej: kafe\n- pushim\n- history\n- exit"
+  },
+  {
+    "timestamp": "2026-06-18 19:24:04",
+    "input": "quiz",
+    "intent": "quiz",
+    "tool_used": "quiz_tool",
+    "result": "Pyetje: Si quhet qellimi i kuptuar nga input-i i perdoruesit?\nHint: Funksioni detect_intent e kthen kete.\nPergjigju me: quiz: ..."
+  },
+  {
+    "timestamp": "2026-06-18 19:24:31",
+    "input": "quiz: Python",
+    "intent": "quiz_answer",
+    "tool_used": "quiz_answer_tool",
+    "result": "Jo tamam. Hint: Funksioni detect_intent e kthen kete."
+  },
+  {
+    "timestamp": "2026-06-18 19:24:51",
+    "input": "help",
+    "intent": "help",
+    "tool_used": null,
+    "result": "Komandat:\n- emri: Arianit\n- status\n- mision\n- pergjigje: funksioni merr input dhe kthen rezultat\n- quiz\n- quiz: json\n- inventar\n- dyqan\n- blej: kafe\n- pushim\n- history\n- exit"
+  },
+  {
+    "timestamp": "2026-06-18 19:25:48",
+    "input": "exit",
+    "intent": "exit",
+    "tool_used": null,
+    "result": "Duke e mbyllur Quest Agent. Shihemi ne misionin tjeter!"
+  },
+  {
+    "timestamp": "2026-06-18 19:31:14",
+    "input": "status",
+    "intent": "status",
+    "tool_used": "status_tool",
+    "result": "Lojtari: Sedat\nLevel: 3\nXP: 10/300\nEnergji: 100\nCoins: 90\nMision aktiv: asnje\nMisione te perfunduara: 4"
+  },
+  {
+    "timestamp": "2026-06-18 19:31:26",
+    "input": "quiz",
+    "intent": "quiz",
+    "tool_used": "quiz_tool",
+    "result": "Pyetje: Cili keyword perdoret per te krijuar funksion ne Python?\nHint: Fillon shumicen e funksioneve ne keto ushtrime.\nPergjigju me: quiz: ..."
+  },
+  {
+    "timestamp": "2026-06-18 19:31:36",
+    "input": "def",
+    "intent": "general",
+    "tool_used": null,
+    "result": "Nuk e kuptova kerkesen. Shkruaj 'help' per komandat."
+  },
+  {
+    "timestamp": "2026-06-18 19:31:43",
+    "input": "def",
+    "intent": "general",
+    "tool_used": null,
+    "result": "Nuk e kuptova kerkesen. Shkruaj 'help' per komandat."
+  },
+  {
+    "timestamp": "2026-06-18 19:31:47",
+    "input": "help",
+    "intent": "help",
+    "tool_used": null,
+    "result": "Komandat:\n- emri: Arianit\n- status\n- mision\n- pergjigje: funksioni merr input dhe kthen rezultat\n- quiz\n- quiz: json\n- inventar\n- dyqan\n- blej: kafe\n- pushim\n- history\n- exit"
+  },
+  {
+    "timestamp": "2026-06-18 19:31:57",
+    "input": "quiz",
+    "intent": "quiz",
+    "tool_used": "quiz_tool",
+    "result": "Pyetje: Si quhet qellimi i kuptuar nga input-i i perdoruesit?\nHint: Funksioni detect_intent e kthen kete.\nPergjigju me: quiz: ..."
+  },
+  {
+    "timestamp": "2026-06-18 19:32:15",
+    "input": "quiz: ipute",
+    "intent": "quiz_answer",
+    "tool_used": "quiz_answer_tool",
+    "result": "Jo tamam. Hint: Funksioni detect_intent e kthen kete."
+  },
+  {
+    "timestamp": "2026-06-18 19:32:22",
+    "input": "quiz",
+    "intent": "quiz",
+    "tool_used": "quiz_tool",
+    "result": "Pyetje: Si quhet qellimi i kuptuar nga input-i i perdoruesit?\nHint: Funksioni detect_intent e kthen kete.\nPergjigju me: quiz: ..."
+  },
+  {
+    "timestamp": "2026-06-18 19:32:27",
+    "input": "quiz\\",
+    "intent": "general",
+    "tool_used": null,
+    "result": "Nuk e kuptova kerkesen. Shkruaj 'help' per komandat."
+  },
+  {
+    "timestamp": "2026-06-18 19:32:30",
+    "input": "quiz",
+    "intent": "quiz",
+    "tool_used": "quiz_tool",
+    "result": "Pyetje: Cili format perdoret shpesh per te ruajtur te dhena ne file?\nHint: E ke perdorur ne ditet 19 dhe 20.\nPergjigju me: quiz: ..."
+  },
+  {
+    "timestamp": "2026-06-18 19:33:08",
+    "input": "json",
+    "intent": "general",
+    "tool_used": null,
+    "result": "Nuk e kuptova kerkesen. Shkruaj 'help' per komandat."
+  },
+  {
+    "timestamp": "2026-06-18 19:33:14",
+    "input": "quiz:json",
+    "intent": "quiz_answer",
+    "tool_used": "quiz_answer_tool",
+    "result": "Sakte! +20 XP dhe +5 coins."
+  },
+  {
+    "timestamp": "2026-06-18 19:33:32",
+    "input": "mision",
+    "intent": "new_mission",
+    "tool_used": "new_mission_tool",
+    "result": "I ke perfunduar te gjitha misionet. Provo quiz per XP ekstra."
+  },
+  {
+    "timestamp": "2026-06-18 19:33:38",
+    "input": "quiz",
+    "intent": "quiz",
+    "tool_used": "quiz_tool",
+    "result": "Pyetje: Cili keyword perdoret per te krijuar funksion ne Python?\nHint: Fillon shumicen e funksioneve ne keto ushtrime.\nPergjigju me: quiz: ..."
+  },
+  {
+    "timestamp": "2026-06-18 19:33:46",
+    "input": "quiz:def",
+    "intent": "quiz_answer",
+    "tool_used": "quiz_answer_tool",
+    "result": "Sakte! +20 XP dhe +5 coins."
+  },
+  {
+    "timestamp": "2026-06-18 19:33:50",
+    "input": "quiz",
+    "intent": "quiz",
+    "tool_used": "quiz_tool",
+    "result": "Pyetje: Si quhet qellimi i kuptuar nga input-i i perdoruesit?\nHint: Funksioni detect_intent e kthen kete.\nPergjigju me: quiz: ..."
+  },
+  {
+    "timestamp": "2026-06-18 19:35:39",
+    "input": "dyqan",
+    "intent": "shop",
+    "tool_used": "shop_tool",
+    "result": "Dyqani:\n- kafe: 10 coins, rikthen 20 energji\n- libri: 30 coins, jep 35 XP\nBli me: blej: kafe ose blej: libri"
+  },
+  {
+    "timestamp": "2026-06-18 19:35:49",
+    "input": "kafe",
+    "intent": "general",
+    "tool_used": null,
+    "result": "Nuk e kuptova kerkesen. Shkruaj 'help' per komandat."
+  },
+  {
+    "timestamp": "2026-06-18 19:36:10",
+    "input": "blej:kafe",
+    "intent": "buy",
+    "tool_used": "buy_tool",
+    "result": "Bleve kafe. Energji +20."
+  },
+  {
+    "timestamp": "2026-06-18 19:36:35",
+    "input": "inventar",
+    "intent": "inventory",
+    "tool_used": "inventory_tool",
+    "result": "- notebook\n- usb_drive\n- python_key\n- workflow_map\n- agent_core\n- archive_badge"
+  },
+  {
+    "timestamp": "2026-06-18 19:36:45",
+    "input": "histori",
+    "intent": "history",
+    "tool_used": "history_tool",
+    "result": "1. [2026-06-18 19:33:50] quiz -> quiz\n2. [2026-06-18 19:35:39] dyqan -> shop\n3. [2026-06-18 19:35:49] kafe -> general\n4. [2026-06-18 19:36:10] blej:kafe -> buy\n5. [2026-06-18 19:36:35] inventar -> inventory"
+  },
+  {
+    "timestamp": "2026-06-18 19:36:58",
+    "input": "pushim",
+    "intent": "rest",
+    "tool_used": "rest_tool",
+    "result": "Pushove pak. Energji +30."
+  },
+  {
+    "timestamp": "2026-06-18 19:37:09",
+    "input": "ndihme",
+    "intent": "help",
+    "tool_used": null,
+    "result": "Komandat:\n- emri: Arianit\n- status\n- mision\n- pergjigje: funksioni merr input dhe kthen rezultat\n- quiz\n- quiz: json\n- inventar\n- dyqan\n- blej: kafe\n- pushim\n- history\n- exit"
+  },
+  {
+    "timestamp": "2026-06-18 19:37:27",
+    "input": "status",
+    "intent": "status",
+    "tool_used": "status_tool",
+    "result": "Lojtari: Sedat\nLevel: 3\nXP: 50/300\nEnergji: 100\nCoins: 90\nMision aktiv: asnje\nMisione te perfunduara: 4"
   }
 ]

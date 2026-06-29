@@ -2,7 +2,7 @@
 
 Ky ushtrim vazhdon idene e diteve 18-20 me AI Agents, intents, tools, history dhe ruajtje ne JSON.
 
-`quest_agent.py` eshte nje mini-loje mesimore ne terminal. Agjenti kupton komandat, nis misione, jep quiz, ruan progresin dhe perdor disa tools per status, inventar, dyqan, pushim dhe histori.
+`quest_agent.py` eshte nje mini-loje mesimore me interface grafike moderne. Agjenti kupton komandat, nis misione, jep quiz, ruan progresin dhe perdor disa tools per status, inventar, dyqan, pushim dhe histori.
 
 ## Si ta nisesh
 
@@ -14,6 +14,12 @@ Nese je ne Windows dhe komanda `python` nuk punon, provo:
 
 ```bash
 py quest_agent.py
+```
+
+Per ta hapur versionin e vjeter ne terminal:
+
+```bash
+python quest_agent.py --cli
 ```
 
 ## Komanda per prove

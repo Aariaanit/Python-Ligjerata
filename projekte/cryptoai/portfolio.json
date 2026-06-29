@@ -1,0 +1,99 @@
+{
+  "cash": 9600.0,
+  "initial_balance": 10000.0,
+  "holdings": {
+    "bitcoin": 0.0014818501833697728,
+    "ethereum": 0.028098607680271115,
+    "solana": 0.6594453009906188,
+    "cardano": 153.18627450980392
+  },
+  "cost_basis": {
+    "bitcoin": 67483.2052,
+    "ethereum": 3558.8952,
+    "solana": 151.6426,
+    "cardano": 0.6528
+  },
+  "watchlist": [
+    "bitcoin",
+    "ethereum"
+  ],
+  "trades": [
+    {
+      "time": "00:20:10",
+      "action": "buy",
+      "coin": "cardano",
+      "amount": 153.18627450980392,
+      "usd": 100.0,
+      "price": 0.6528,
+      "by": "user",
+      "pnl": 0.0,
+      "tick": 4
+    },
+    {
+      "time": "00:20:19",
+      "action": "buy",
+      "coin": "bitcoin",
+      "amount": 0.0014818501833697728,
+      "usd": 100.0,
+      "price": 67483.2052,
+      "by": "user",
+      "pnl": 0.0,
+      "tick": 4
+    },
+    {
+      "time": "00:20:23",
+      "action": "buy",
+      "coin": "ethereum",
+      "amount": 0.028098607680271115,
+      "usd": 100.0,
+      "price": 3558.8952,
+      "by": "user",
+      "pnl": 0.0,
+      "tick": 4
+    },
+    {
+      "time": "00:20:29",
+      "action": "buy",
+      "coin": "solana",
+      "amount": 0.6594453009906188,
+      "usd": 100.0,
+      "price": 151.6426,
+      "by": "user",
+      "pnl": 0.0,
+      "tick": 4
+    }
+  ],
+  "price_history": {
+    "bitcoin": [
+      68439.0899,
+      70524.161,
+      69711.7138,
+      67483.2052
+    ],
+    "ethereum": [
+      3567.3933,
+      3482.9814,
+      3465.8618,
+      3558.8952
+    ],
+    "solana": [
+      157.9552,
+      152.8467,
+      152.1922,
+      151.6426
+    ],
+    "cardano": [
+      0.6227,
+      0.6413,
+      0.6571,
+      0.6528
+    ]
+  },
+  "tick_count": 4,
+  "bot_performance": {
+    "total_trades": 0,
+    "wins": 0,
+    "losses": 0,
+    "bot_pnl": 0.0
+  }
+}

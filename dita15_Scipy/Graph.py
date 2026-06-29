@@ -16,7 +16,7 @@ print(connected_components(newarr))
 from scipy.spatial.distance import euclidean
 
 p1 = (1, 2)
-p2 = (10, 2)
+p2 = (3, 2)
 
 res = euclidean(p1, p2)
 

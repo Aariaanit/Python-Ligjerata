@@ -1,6 +1,8 @@
 import json
+import tkinter as tk
 from datetime import datetime
 from pathlib import Path
+from tkinter import messagebox, ttk
 
 
 BASE_DIR = Path(__file__).resolve().parents[1]
@@ -248,33 +250,270 @@ def agent_response(user_input):
     return response
 
 
-def print_response(response):
-    print("\n--- Workflow Agent ---")
-    print(f"Intent: {response['intent']}")
-    print(f"Tool: {response['tool_used']}")
+def format_response(response):
+    lines = [
+        "--- Workflow Agent ---",
+        f"Intent: {response['intent']}",
+        f"Tool: {response['tool_used']}",
+    ]
 
     if response["plan"]:
-        print("Plani:")
+        lines.append("")
+        lines.append("Plani:")
         for index, step in enumerate(response["plan"], start=1):
-            print(f"  {index}. {step}")
+            lines.append(f"{index}. {step}")
 
-    print(f"Rezultati:\n{response['result']}")
+    lines.append("")
+    lines.append("Rezultati:")
+    lines.append(str(response["result"]))
+    return "\n".join(lines)
+
+
+def format_history():
+    if not history:
+        return "Nuk ka ende histori."
+
+    lines = ["--- History ---"]
+    for index, item in enumerate(history, start=1):
+        response = item.get("response", {})
+        lines.append(f"{index}. [{item.get('timestamp', '')}] {item.get('input', '')}")
+        lines.append(f"   Intent: {response.get('intent')}")
+        lines.append(f"   Tool: {response.get('tool_used')}")
+
+    return "\n".join(lines)
+
+
+def print_response(response):
+    print("\n" + format_response(response))
     print("-" * 35)
 
 
 def print_history():
-    print("\n--- History ---")
-    if not history:
-        print("Nuk ka ende histori.")
-        return
-
-    for index, item in enumerate(history, start=1):
-        print(f"{index}. [{item['timestamp']}] {item['input']}")
-        print(f"   Intent: {item['response']['intent']}")
-        print(f"   Tool: {item['response']['tool_used']}")
+    print("\n" + format_history())
 
 
-def main():
+class WorkflowAgentApp:
+    def __init__(self, root):
+        self.root = root
+        self.root.title("Workflow Agent")
+        self.root.geometry("900x620")
+        self.root.minsize(760, 520)
+
+        self.colors = {
+            "bg": "#f4f7fb",
+            "panel": "#ffffff",
+            "primary": "#2563eb",
+            "primary_dark": "#1d4ed8",
+            "text": "#1f2937",
+            "muted": "#64748b",
+            "border": "#d8e0ec",
+        }
+
+        self.root.configure(bg=self.colors["bg"])
+        self.setup_style()
+        self.build_interface()
+
+    def setup_style(self):
+        style = ttk.Style()
+        style.theme_use("clam")
+        style.configure("TFrame", background=self.colors["bg"])
+        style.configure("Panel.TFrame", background=self.colors["panel"])
+        style.configure(
+            "TLabel",
+            background=self.colors["bg"],
+            foreground=self.colors["text"],
+            font=("Segoe UI", 10),
+        )
+        style.configure(
+            "Title.TLabel",
+            background=self.colors["bg"],
+            foreground=self.colors["text"],
+            font=("Segoe UI", 22, "bold"),
+        )
+        style.configure(
+            "Muted.TLabel",
+            background=self.colors["bg"],
+            foreground=self.colors["muted"],
+            font=("Segoe UI", 10),
+        )
+        style.configure("TButton", font=("Segoe UI", 10), padding=(12, 8))
+        style.configure(
+            "Accent.TButton",
+            background=self.colors["primary"],
+            foreground="#ffffff",
+        )
+        style.map(
+            "Accent.TButton",
+            background=[("active", self.colors["primary_dark"])],
+            foreground=[("active", "#ffffff")],
+        )
+
+    def build_interface(self):
+        container = ttk.Frame(self.root, padding=22)
+        container.pack(fill="both", expand=True)
+
+        header = ttk.Frame(container)
+        header.pack(fill="x", pady=(0, 18))
+
+        ttk.Label(header, text="Workflow Agent", style="Title.TLabel").pack(anchor="w")
+        ttk.Label(
+            header,
+            text="Shkruaj nje kerkese, zgjidh nje shembull, ose kontrollo historine.",
+            style="Muted.TLabel",
+        ).pack(anchor="w", pady=(4, 0))
+
+        main = ttk.Frame(container)
+        main.pack(fill="both", expand=True)
+        main.columnconfigure(0, weight=3)
+        main.columnconfigure(1, weight=1)
+        main.rowconfigure(0, weight=1)
+
+        self.build_chat_panel(main)
+        self.build_side_panel(main)
+
+    def build_chat_panel(self, parent):
+        panel = ttk.Frame(parent, style="Panel.TFrame", padding=16)
+        panel.grid(row=0, column=0, sticky="nsew", padx=(0, 14))
+        panel.rowconfigure(1, weight=1)
+        panel.columnconfigure(0, weight=1)
+
+        ttk.Label(
+            panel,
+            text="Kerkesa",
+            background=self.colors["panel"],
+            foreground=self.colors["text"],
+            font=("Segoe UI", 11, "bold"),
+        ).grid(row=0, column=0, sticky="w")
+
+        self.output_text = tk.Text(
+            panel,
+            wrap="word",
+            bg="#f8fafc",
+            fg=self.colors["text"],
+            relief="solid",
+            bd=1,
+            highlightthickness=1,
+            highlightbackground=self.colors["border"],
+            font=("Consolas", 10),
+            padx=12,
+            pady=12,
+        )
+        self.output_text.grid(row=1, column=0, sticky="nsew", pady=10)
+        self.output_text.insert(
+            "1.0",
+            "Mire se erdhe!\n\nProvo: planifiko: meso Python per provim",
+        )
+        self.output_text.configure(state="disabled")
+
+        input_frame = ttk.Frame(panel, style="Panel.TFrame")
+        input_frame.grid(row=2, column=0, sticky="ew")
+        input_frame.columnconfigure(0, weight=1)
+
+        self.input_entry = ttk.Entry(input_frame, font=("Segoe UI", 11))
+        self.input_entry.grid(row=0, column=0, sticky="ew", padx=(0, 10), ipady=6)
+        self.input_entry.bind("<Return>", lambda event: self.run_agent())
+        self.input_entry.focus()
+
+        ttk.Button(
+            input_frame,
+            text="Dergo",
+            style="Accent.TButton",
+            command=self.run_agent,
+        ).grid(row=0, column=1)
+
+    def build_side_panel(self, parent):
+        panel = ttk.Frame(parent, style="Panel.TFrame", padding=16)
+        panel.grid(row=0, column=1, sticky="nsew")
+        panel.columnconfigure(0, weight=1)
+
+        ttk.Label(
+            panel,
+            text="Komanda te shpejta",
+            background=self.colors["panel"],
+            foreground=self.colors["text"],
+            font=("Segoe UI", 11, "bold"),
+        ).grid(row=0, column=0, sticky="w", pady=(0, 10))
+
+        commands = [
+            ("Planifiko", "planifiko: meso Python dhe AI Agents"),
+            ("Shto detyre", "shto detyre: ushtro funksionet"),
+            ("Shfaq detyrat", "shfaq detyrat"),
+            ("Kontrollo tekstin", "kontrollo tekstin: Une po mesoj AI Agents"),
+            ("Llogarit", "llogarit 25 * 4"),
+            ("Ndihme", "help"),
+        ]
+
+        for row, (label, command) in enumerate(commands, start=1):
+            ttk.Button(
+                panel,
+                text=label,
+                command=lambda value=command: self.use_command(value),
+            ).grid(row=row, column=0, sticky="ew", pady=4)
+
+        ttk.Separator(panel).grid(
+            row=len(commands) + 1,
+            column=0,
+            sticky="ew",
+            pady=14,
+        )
+
+        ttk.Button(panel, text="History", command=self.show_history).grid(
+            row=len(commands) + 2,
+            column=0,
+            sticky="ew",
+            pady=4,
+        )
+        ttk.Button(panel, text="Pastro ekranin", command=self.clear_output).grid(
+            row=len(commands) + 3,
+            column=0,
+            sticky="ew",
+            pady=4,
+        )
+        ttk.Button(panel, text="Mbyll", command=self.root.destroy).grid(
+            row=len(commands) + 4,
+            column=0,
+            sticky="ew",
+            pady=4,
+        )
+
+    def use_command(self, command):
+        self.input_entry.delete(0, tk.END)
+        self.input_entry.insert(0, command)
+        self.run_agent()
+
+    def run_agent(self):
+        user_input = self.input_entry.get().strip()
+
+        if not user_input:
+            messagebox.showinfo("Workflow Agent", "Te lutem shkruaj nje kerkese.")
+            return
+
+        if user_input.lower() == "history":
+            self.show_history()
+            self.input_entry.delete(0, tk.END)
+            return
+
+        response = agent_response(user_input)
+        self.show_output(format_response(response))
+        self.input_entry.delete(0, tk.END)
+
+        if response["intent"] == "exit":
+            self.root.after(700, self.root.destroy)
+
+    def show_history(self):
+        self.show_output(format_history())
+
+    def clear_output(self):
+        self.show_output("")
+
+    def show_output(self, text):
+        self.output_text.configure(state="normal")
+        self.output_text.delete("1.0", tk.END)
+        self.output_text.insert("1.0", text)
+        self.output_text.configure(state="disabled")
+
+
+def main_cli():
     print("Workflow Agent u nis.")
     print("Shkruaj 'help' per komandat.")
 
@@ -294,6 +533,12 @@ def main():
 
         if response["intent"] == "exit":
             break
+
+
+def main():
+    root = tk.Tk()
+    WorkflowAgentApp(root)
+    root.mainloop()
 
 
 if __name__ == "__main__":

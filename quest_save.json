@@ -1,13 +1,27 @@
 {
-  "player_name": "Arianit",
-  "level": 1,
-  "xp": 20,
+  "player_name": "Sedat",
+  "level": 3,
+  "xp": 50,
   "energy": 100,
-  "coins": 10,
+  "coins": 90,
   "inventory": [
     "notebook",
-    "usb_drive"
+    "usb_drive",
+    "python_key",
+    "workflow_map",
+    "agent_core",
+    "archive_badge"
   ],
-  "completed_missions": [],
-  "active_mission": null
+  "completed_missions": [
+    "python_gate",
+    "workflow_bridge",
+    "agent_lab",
+    "json_archive"
+  ],
+  "active_mission": null,
+  "last_quiz": {
+    "question": "Si quhet qellimi i kuptuar nga input-i i perdoruesit?",
+    "answer": "intent",
+    "hint": "Funksioni detect_intent e kthen kete."
+  }
 }

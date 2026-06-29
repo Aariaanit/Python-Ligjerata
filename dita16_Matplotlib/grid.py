@@ -12,6 +12,6 @@ plt.ylabel("Calorie Burnage")
 
 plt.plot(x, y)
 
-plt.grid(axis = 'y')
+plt.grid(axis = 'y', color = 'r', linestyle = '--', linewidth = 1)
 
 plt.show()

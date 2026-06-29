@@ -2,7 +2,7 @@ try:
     # Hapja e skedarit për lexim
     with open("demofile.txt", "r") as file:
         # Leximi i numrave nga skedari
-        numrat = file.readlines()
+        numrat = file.read().split()
         
         # Kontrolli nëse lista e numrave është e zbrazët
         if not numrat:

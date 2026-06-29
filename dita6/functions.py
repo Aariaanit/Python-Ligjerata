@@ -27,7 +27,7 @@ name("Arianit", "Tershnjaku")
 #Arbitrary Arguments, *args
 
 def nota(*vlera):
-    print("Nota eshte: " , vlera[0])
+    print("Nota eshte: " , vlera[3])
 
 nota(2, 3, 4, 5)
 
@@ -80,7 +80,7 @@ print("Recursion")
 def numri(x, y):
     if x <= y:
         print(x) 
-        numri(x+2, y)
+        numri(x+1, y)
 numri(0,10)
 
 print("\nRecursion Example Results")
@@ -101,7 +101,7 @@ print("\nDetyre")
 def incr_num(x, y):
     if x <= y:
         print(x) 
-        incr_num(x+1, y)
+        incr_num(x+2, y)
 incr_num(0,100)
 
 

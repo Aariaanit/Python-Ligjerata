@@ -89,21 +89,21 @@ print(next(myiter))
 print("\nStopIteration")
 #The example above would continue forever if you had enough next() statements, or if it was used in a for loop.
 
-# class number:
-#   def __iter__(self):
-#     self.a = 1
-#     return self
+class number:
+  def __iter__(self):
+    self.a = 1
+    return self
 
-#   def __next__(self):
-#     x = self.a
-#     self.a += 1
-#     return x
+  def __next__(self):
+    x = self.a
+    self.a += 1
+    return x
 
-# myclass = number()
-# myiter = iter(myclass)
+myclass = number()
+myiter = iter(myclass)
 
-# for x in myiter:
-#   print(x)
+for x in myiter:
+  print(x)
  
 
 class number:

@@ -14,7 +14,7 @@ class FibonacciIterator:
             return result
         else:
             raise StopIteration
-
+k
 def main():
     max_num = int(input("Shkruani numrin maksimal të numrave Fibonacci që dëshironi të shfaqni: "))
     fib_iter = FibonacciIterator(max_num)

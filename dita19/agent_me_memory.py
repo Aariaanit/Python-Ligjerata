@@ -1,13 +1,12 @@
 from datetime import datetime
 
-
 history = []
 notes = []
 
 def detect_intent(user_input):
     text = user_input.lower().strip()
 
-    if text in {"exit", "quit", "dal"}:
+    if text in {"exit", "quit", "dal", "mbyll", "shko", "largohu", "bye", "goodbye", "see you", "mshele", "mbylle"}:
         return "exit"
 
     if text in {"help", "ndihme"}:

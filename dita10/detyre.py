@@ -1,4 +1,5 @@
 import json
+from pathlib import Path
 
 def shkruaj_dhe_proceso(file_path, numrat):
     with open(file_path, 'w') as file:
@@ -16,8 +17,9 @@ def shkruaj_dhe_proceso(file_path, numrat):
     return numri_max, numri_min
 
 def main():
+
+    file_path = Path(__file__).with_name('numrat.json')
     numrat = [4, 7, 2, 10, 5, 9, 1, 8, 3, 6]
-    file_path = 'x.json'
     numri_max, numri_min = shkruaj_dhe_proceso(file_path, numrat)
     
     print("Numri maksimal:", numri_max)

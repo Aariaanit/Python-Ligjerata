@@ -1,14 +1,102 @@
 [
   {
     "text": "Duhet te praktikoj me shume",
-    "saved_at": "2026-04-24 14:57:27"
+    "created_at": "2026-04-24 14:57:27",
+    "done": false
   },
   {
     "text": "Sot mesuam workflow dhe JSON",
-    "saved_at": "2026-04-29 14:52:37"
+    "created_at": "2026-04-29 14:52:37",
+    "done": false
   },
   {
     "text": "Sot mesuam AI Agents workflow",
-    "saved_at": "2026-04-29 14:55:37"
+    "created_at": "2026-04-29 14:55:37",
+    "done": false
+  },
+  {
+    "text": "Plan mesimi per Python functions u krijua.",
+    "created_at": "2026-05-15 15:55:39",
+    "done": false
+  },
+  {
+    "text": "Plan mesimi per AI Agents u krijua.",
+    "created_at": "2026-05-15 15:57:18",
+    "done": false
+  },
+  {
+    "text": "Sot mesova JSON",
+    "created_at": "2026-05-15 15:59:37",
+    "done": false
+  },
+  {
+    "text": "Sot mesova AI Agents",
+    "created_at": "2026-05-15 15:59:52",
+    "done": false
+  },
+  {
+    "text": "Ushtrime per AI Agents",
+    "created_at": "2026-05-15 16:01:17",
+    "done": false
+  },
+  {
+    "text": "Sot mesuam workflow dhe JSON",
+    "created_at": "2026-05-15 16:06:59",
+    "done": false
+  },
+  {
+    "text": "Plan mesimi per Python functions u krijua.",
+    "created_at": "2026-06-16 19:21:34",
+    "done": false
+  },
+  {
+    "text": "ushtro funksionet",
+    "created_at": "2026-06-16 19:24:31",
+    "done": false
+  },
+  {
+    "text": "detyr per AI Agents",
+    "created_at": "2026-06-16 19:25:03",
+    "done": false
+  },
+  {
+    "text": "Sot mesuam workflow dhe JSON",
+    "created_at": "2026-06-16 19:30:29",
+    "done": false
+  },
+  {
+    "text": "Sot mesuam workflow dhe JSON",
+    "created_at": "2026-06-17 12:06:44",
+    "done": false
+  },
+  {
+    "text": "ushtro funksionet",
+    "created_at": "2026-06-23 19:37:01",
+    "done": false
+  },
+  {
+    "text": "perserit AI Agents",
+    "created_at": "2026-06-23 19:37:30",
+    "done": false
+  },
+  {
+    "text": "ushtro funksionet",
+    "created_at": "2026-06-23 19:37:49",
+    "done": false
+  },
+  {
+    "text": "ushtro funksionet",
+    "created_at": "2026-06-24 12:25:18",
+    "done": false
+  },
+  {
+    "text": "ushtro funksionet",
+    "created_at": "2026-06-25 15:25:44",
+    "done": false
+  },
+  {
+    "text": "ushtro funksionet",
+    "created_at": "2026-06-29 18:14:54",
+    "done": false
   }
 ]

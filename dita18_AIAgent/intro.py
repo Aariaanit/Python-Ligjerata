@@ -9,13 +9,11 @@ def detect_intent(user_input):
 
     return "general"
 
-
 def calculator_tool(expression):
     try:
         return eval(expression)
     except Exception as error:
         return f"Gabim ne llogaritje: {error}"
-
 
 def agent_response(user_input):
     intent = detect_intent(user_input)

@@ -10,6 +10,6 @@ df = pd.DataFrame(data)
 
 print(df) 
 
-# print(df.loc[0])
+#print(df.loc[0])
 
-# print(df.loc[[0, 4]])
+#print(df.loc[[0, 4]])

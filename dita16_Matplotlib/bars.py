@@ -4,7 +4,7 @@ import numpy as np
 
 # Horizontal
 x = np.array(["A", "B", "C", "D"])
-y = np.array([30, 40, 10, 20])
+y = np.array([61, 20, 10, 9])
 
 plt.barh(x, y)
 plt.show()

@@ -6,7 +6,7 @@ import pandas as pd
     # Empty cells
     # Data in wrong format
     # Wrong data
-    # Duplicates
+    # Duplicates1
     
 # Empty cells
 
