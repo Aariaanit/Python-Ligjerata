@@ -19,3 +19,5 @@ print("Shuma: ", shuma)
 print("Ndryshimi: ", ndryshimi)
 print("Prodhimi: ", prodhimi)
 print("Pjesëtimi: ", pjesetimi)
+
+print("Llogaritjet u kryen me sukses!")
