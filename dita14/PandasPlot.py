@@ -1,8 +1,9 @@
+from pathlib import Path
 import pandas as pd
 import matplotlib.pyplot as plt
 
 #ploting
-df = pd.read_csv('C:\\Users\\ArianitDB\\Desktop\\Python\\dita14\\data.csv')
+df = pd.read_csv(Path(__file__).resolve().parent / 'data.csv')
 
 df.plot()
 

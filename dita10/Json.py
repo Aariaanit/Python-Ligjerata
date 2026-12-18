@@ -1,9 +1,9 @@
 #JSON in Python
 
-import json
+import json 
 
 # some JSON:
-x = '{ "fname":"Arianit", "lname":"Tershnjaku","age":29}'
+x = '{"fname":"Arianit", "lname":"Tershnjaku","age":29}'
 
 print(x) 
 print()

@@ -15,7 +15,7 @@ mn.text("Arianit")
 a = mn.person["name"]
 print(a)
 
-# a = mn.person["name"]
+# a = modulName.person["name"]
 # print(a)
 
 

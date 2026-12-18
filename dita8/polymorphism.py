@@ -65,8 +65,6 @@ plane1 = Plane("Boeing", "747")
 for x in (car1, boat1, plane1):
   x.move()
 
-
-
 #Inheritance Class Polymorphism
 print("\n Inheritance Class Polymorphism")
 

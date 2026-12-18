@@ -1,3 +1,4 @@
+from pathlib import Path
 import pandas as pd
 
 # Data cleaning means fixing bad data in your data set.
@@ -11,7 +12,7 @@ import pandas as pd
 # Empty cells
 
 #Remove empty row 
-df = pd.read_csv('C:\\Users\\ArianitDB\\Desktop\\Python\\dita14\\data.csv')
+df = pd.read_csv(Path(__file__).resolve().parent / 'data.csv')
 
 new_df = df.dropna()
 

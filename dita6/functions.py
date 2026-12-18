@@ -83,8 +83,10 @@ def numri(x, y):
         numri(x+1, y)
 numri(0,10)
 
+
 print("\nRecursion Example Results")
 #Recursion Example Results
+#Fibonacci numbers using recursion
 def rec(k):
   if(k > 0):
     result = k + rec(k - 1)

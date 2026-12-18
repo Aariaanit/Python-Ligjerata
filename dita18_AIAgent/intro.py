@@ -46,7 +46,7 @@ def agent_response(user_input):
 
 
 examples = [
-    "Llogarit 25 * 16",
+    "Llogarit 20 * 16",
     "Lexo file notes.txt",
     "Cfare eshte nje AI Agent?",
 ]

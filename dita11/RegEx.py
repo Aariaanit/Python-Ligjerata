@@ -2,7 +2,7 @@ import re
 
 
 txt = "Shkolla Digjitale Prizren"
-x = re.search("^S.*Pri$", txt)
+x = re.search("^S.*en$", txt)
  
 if x:
   print("YES! We have a match!")
@@ -24,7 +24,7 @@ else:
 #findall
 print("\nFindAll")
 txt = "Shkolla Digjitale Prizren"
-x = re.findall("l", txt)
+x = re.findall("Shkolla", txt)
 print(x)
 
 #search

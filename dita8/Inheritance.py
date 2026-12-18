@@ -21,6 +21,9 @@ x.printname()
 class Student(Person):
   pass
 
+x = Student("Arianit", "Tershnjaku")
+x.printname()
+
 
 print("Add the __init__() Function")
 #Add the __init__() Function

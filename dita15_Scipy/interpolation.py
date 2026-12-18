@@ -3,12 +3,12 @@
 from scipy.interpolate import interp1d
 import numpy as np
 
-xs = np.arange(10)
+xs = np.arange(11)
 ys = 2*xs + 1
 
 interp_func = interp1d(xs, ys)
 
-newarr = interp_func(np.arange(2.1, 4, 0.1))
+newarr = interp_func(np.arange(2.1, 5, 0.1))
 
 print(newarr)
 

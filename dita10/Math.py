@@ -11,6 +11,7 @@ x = abs(-7.25)
  
 print(x)
 
+
 x = pow(4, 3)
 
 print(x)
@@ -31,8 +32,3 @@ print(x)
 x = math.pi
 
 print(x)
-
-
-
-
-

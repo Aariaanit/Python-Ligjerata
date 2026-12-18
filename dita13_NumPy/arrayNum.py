@@ -9,8 +9,9 @@ x = np.array([1, 2, 3, 4])
 print(x[1])
 print(x[2] + x[3])
 
-y = np.array([[1,2,3,4,5], 
-              [6,7,8,9,10]
+y = np.array([
+                [1,2,3,4,5], 
+                [6,7,8,9,10]
               ])
 
 print('Elementi i dyte ne rreshtin e pare: ', y[0, 1])

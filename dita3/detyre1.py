@@ -9,3 +9,5 @@ for numri in numrat:
     shuma += int(numri)
     
 print("Shuma e numrave të parë në varg është:", shuma)
+
+

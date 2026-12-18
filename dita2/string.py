@@ -84,7 +84,7 @@ x = txt.capitalize()
 
 print(x)
 
-txt = " Shkolla Digjitale Prizren Prizren "
+txt = " Shkolla Digjitale Prizren "
 
 x = txt.center(40,"-")
 

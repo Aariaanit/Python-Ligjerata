@@ -18,7 +18,7 @@ def fun():
   def fun1():
     print(x)
   fun1()
-
+  print(x)
 fun()
 
 

@@ -6,8 +6,8 @@ import numpy as np
 x = np.array(["A", "B", "C", "D"])
 y = np.array([61, 20, 10, 9])
 
-plt.barh(x, y)
+plt.bar(x, y)
 plt.show()
 
-plt.bar(x, y, color = "red")
+plt.barh(x, y, color = "red")
 plt.show()

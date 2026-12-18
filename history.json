@@ -1176,5 +1176,85 @@
       "plan": [],
       "result": "Provo keto komanda:\n- planifiko: meso Python per provim\n- shto detyre: ushtro funksionet\n- ruaj shenim: perserit AI Agents\n- shfaq detyrat\n- shfaq shenimet\n- kontrollo tekstin: Une po mesoj AI Agents\n- llogarit 25 * 4\n- history\n- exit"
     }
+  },
+  {
+    "timestamp": "2026-11-09 16:26:38",
+    "input": "efwEFDSA",
+    "response": {
+      "intent": "general",
+      "tool_used": null,
+      "plan": [],
+      "result": "Nuk e kuptova kerkesen. Shkruaj 'help' per komandat."
+    }
+  },
+  {
+    "timestamp": "2026-11-09 16:26:41",
+    "input": "FDVFDVDFV",
+    "response": {
+      "intent": "general",
+      "tool_used": null,
+      "plan": [],
+      "result": "Nuk e kuptova kerkesen. Shkruaj 'help' per komandat."
+    }
+  },
+  {
+    "timestamp": "2026-11-09 16:28:39",
+    "input": "HELLO",
+    "response": {
+      "intent": "general",
+      "tool_used": null,
+      "plan": [],
+      "result": "Nuk e kuptova kerkesen. Shkruaj 'help' per komandat."
+    }
+  },
+  {
+    "timestamp": "2026-11-09 16:28:44",
+    "input": "hello",
+    "response": {
+      "intent": "general",
+      "tool_used": null,
+      "plan": [],
+      "result": "Nuk e kuptova kerkesen. Shkruaj 'help' per komandat."
+    }
+  },
+  {
+    "timestamp": "2026-11-09 16:28:51",
+    "input": "hello",
+    "response": {
+      "intent": "general",
+      "tool_used": null,
+      "plan": [],
+      "result": "Nuk e kuptova kerkesen. Shkruaj 'help' per komandat."
+    }
+  },
+  {
+    "timestamp": "2026-11-09 16:28:57",
+    "input": "help",
+    "response": {
+      "intent": "help",
+      "tool_used": null,
+      "plan": [],
+      "result": "Provo keto komanda:\n- planifiko: meso Python per provim\n- shto detyre: ushtro funksionet\n- ruaj shenim: perserit AI Agents\n- shfaq detyrat\n- shfaq shenimet\n- kontrollo tekstin: Une po mesoj AI Agents\n- llogarit 25 * 4\n- history\n- exit"
+    }
+  },
+  {
+    "timestamp": "2026-11-09 16:29:03",
+    "input": "planifiko",
+    "response": {
+      "intent": "general",
+      "tool_used": null,
+      "plan": [],
+      "result": "Nuk e kuptova kerkesen. Shkruaj 'help' per komandat."
+    }
+  },
+  {
+    "timestamp": "2026-11-09 16:29:23",
+    "input": "exit",
+    "response": {
+      "intent": "exit",
+      "tool_used": null,
+      "plan": [],
+      "result": "Duke e mbyllur Workflow Agent. Suksese ne ushtrime!"
+    }
   }
 ]

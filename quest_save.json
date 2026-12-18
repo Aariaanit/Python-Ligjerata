@@ -1,9 +1,9 @@
 {
-  "player_name": "Sedat",
-  "level": 3,
-  "xp": 50,
+  "player_name": "Erdi",
+  "level": 1,
+  "xp": 40,
   "energy": 100,
-  "coins": 90,
+  "coins": 10,
   "inventory": [
     "notebook",
     "usb_drive",
@@ -18,10 +18,5 @@
     "agent_lab",
     "json_archive"
   ],
-  "active_mission": null,
-  "last_quiz": {
-    "question": "Si quhet qellimi i kuptuar nga input-i i perdoruesit?",
-    "answer": "intent",
-    "hint": "Funksioni detect_intent e kthen kete."
-  }
+  "active_mission": null
 }

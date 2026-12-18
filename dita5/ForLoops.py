@@ -27,6 +27,7 @@ for i in text:
         break
     
 print()   
+###################################
 
 text = ['Shkolla', 'Digjitale', 'Prizren']
 for i in text:
@@ -63,6 +64,9 @@ for x in range(6):
     print(x)
 else:
     print("Finished!")
+
+
+
 print()
 print("Nested Loops")
 
@@ -73,3 +77,4 @@ text = [1,2,3]
 for x in name:
     for y in text:
         print(x, y)
+        

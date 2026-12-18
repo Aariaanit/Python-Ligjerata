@@ -39,9 +39,9 @@ finally:
   
 
 try:
-  f = open("demofile4.txt", "w")
+  f = open("demofile2.txt", "w")
   try:
-    f.write("Arianit Tershnjaku")
+    f.write("Arianit Tershnjaku Dragash")
   except:
     print("Something went wrong when writing to the file")
   finally:

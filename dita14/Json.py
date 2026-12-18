@@ -1,3 +1,5 @@
+from pathlib import Path
+
 import pandas as pd
 
 data = {
@@ -41,6 +43,6 @@ print(df)
 
 print("Data Json")
 
-df = pd.read_json('C:\\Users\\ArianitDB\\Desktop\\Python\\dita14\\data.json')
+df = pd.read_json(Path(__file__).resolve().parent / 'data.json')
 
 print(df.to_string())
