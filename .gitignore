@@ -1,0 +1,13 @@
+# Local development tools and Gradle cache
+/.build-tools/
+/.build-python/
+/.gn-gradle/
+
+# Python bytecode
+__pycache__/
+*.pyc
+
+# Gesture Ninja has its own Git repository and local runtime files
+/erdi_Project/PrizrenCodeFest-LojaNinja/
+/data/gesture_ninja.db*
+/logs/gesture_ninja.log*

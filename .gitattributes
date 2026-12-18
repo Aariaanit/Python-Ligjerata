@@ -1,0 +1,9 @@
+.gitattributes text eol=lf
+.gitignore text eol=lf
+
+# Keep the existing LF endings in the agent exercises.
+dita18_AIAgent/*.py text eol=lf
+dita19/*.py text eol=lf
+dita20_AIAgent_Workflow/*.py text eol=lf
+dita21_Quest_Agent/*.py text eol=lf
+dita22_Quest_Agent_Adventure/*.py text eol=lf
